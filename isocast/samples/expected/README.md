@@ -8,5 +8,14 @@ These files are generated from `samples/genesis-reading-720p.m4v` by the local s
 | `genesis-verses.json` | Five clean verse lines with start times and Indonesian translations | Derived from the Vatican Genesis 1:1-5 text and the translated segments |
 | `genesis-1-1-id.wav` | First Indonesian verse rendered by Chatterbox-TTS-Indonesian | `sidecar/scripts/render_chatterbox.py`, 4.08 s at 24 kHz mono, 31.1 s generation |
 | `genesis-id-dub.wav` | Full five-verse Indonesian dub track, 63.40 s at 24 kHz mono | Same script; 219.9 s total CPU time including 48.2 s model load |
+| `genesis-foundation-captions.json` | Same 13 segments translated by on-device Apple Foundation Models | `cd sidecar && uv run isocast-sidecar translate ../samples/expected/genesis-captions.json --out ../samples/expected/genesis-foundation-captions.json --backend foundation --work <SCRATCH_VOLUME>/Projects/isocast/experiments/apple/work`; 19.48 s total |
+| `apple-vision-bench.json` | Warm Apple Vision face and person-segmentation timings on one 1280×720 frame | `swift sidecar/apple/vision_probe.swift <frame.jpg> <mask.png> --quality accurate --warm 1 --runs 6 --metrics samples/expected/apple-vision-bench.json`; face 9.92 ms mean, segmentation 72.27 ms mean |
+| `floating-face.jpg` | Release frame of the single floating face circle with original background and spectrum ring | `examples/speaker-stage/floating.toml`, `isocast frame --width 1280` |
+| `floating-avatar.jpg` | Avatar fallback covering the floating circle when the face is lost | Same scene with a 0.95 face threshold |
+| `floating-full-matte.jpg` | Full-frame `full` scene with background removal only | Same setup switched to scene `full` |
+| `multi.jpg` | Two-speaker floating circle stage with two rings and four caption items | `examples/speaker-stage/multi.toml`, release engine, `isocast frame --width 1280` |
+| `multi-avatar-b.jpg` | Speaker B showing its avatar fallback while speaker A keeps its face circle | Same setup with only speaker B's face threshold raised to 0.95 |
 
-The caption sidecar's full Whisper + OPUS-MT run took 28.16 s for 73.5 s of source audio on the M1. The TTS run is too slow for live dubbing and is useful for offline/post-production tests.
+The caption sidecar's full Whisper + OPUS-MT run took 28.16 s for 73.5 s of source audio on the M1. The optional Foundation translator took 19.48 s for the same 13 segments and gave cleaner verse text; see `sidecar/apple/README.md`. The TTS run is too slow for live dubbing and is useful for offline/post-production tests.
+
+A clean release run of `multi.toml` on 2026-12-23 recorded 12.0 s: 360 frames per file for both ISO files and the program, 0 dropped frames, 0 audio dropouts, about 39–43% of one CPU core, and about 208–218 MB resident memory on the final release build.
