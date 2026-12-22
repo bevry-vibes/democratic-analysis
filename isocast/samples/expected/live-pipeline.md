@@ -57,3 +57,10 @@ With `/Users/balupton/.cargo/target/release/isocast` on 2026-12-23 and `floating
 
 Generated clips `dub-00001.wav`–`dub-00005.wav` (48 kHz WAV, 5.4 s / 2.33 s / 2.72 s / 0.71 s / 1.72 s; say 1.41 s / 1.01 s / 1.03 s / 0.95 s / 0.96 s). Recorded program audio (11.0 s, RMS 0.122, peak 0.725) matched generated clips at normalized correlation 0.924 at 2.70 s, 0.453 at 4.93 s, 1.000 at 5.93 s, and 1.000 at 9.03 s (clip 1 overlapped the pre-recording period; original-English best correlation stayed at 0.219 or below). Caption keys changed live in the setup polling loop: first English/Indonesian pair at 0.31 s into recording, then further pairs at 1.15 s, 3.95 s, 5.07 s, and 8.16 s, with clearing in between.
 
+## Persistent Apple Foundation translator (live)
+
+`--live-translator foundation` now keeps one `foundation_translate_service.swift` process and `LanguageModelSession` warm instead of starting Swift per utterance. Debug run: `ready whisper=1478ms translator=3707ms` (includes a warm-up translation); three live utterances translated in 874 ms, 668 ms, and 782 ms with outputs "Baiklah, dan ini saya bergerak sambil membaca.", "Bab pertama Kejadian.", and "Sebagai pengujian fungsi audio.". Final release-engine run: `ready whisper=1245ms translator=3107ms`; utterances translated in 726 ms and 750 ms ("Baik, dan ini saya bergerak sambil membaca.", "Membaca bab pertama Kejadian."). This is cleaner than OPUS-MT but slower than its warm 0.1–0.5 s; OPUS-MT stays the default.
+
+## Matte threshold refinement
+
+`matte` now has a `threshold` field (default 0.5, sample setups 0.60) applied in the shader as `smoothstep(threshold - feather, threshold + feather, raw)`. Raising it from 0.5 removes low-confidence background haze but can cut hair/details; 0.68 caused visible holes on highlights in a live test, so 0.60 is used. A residual hair halo remains and is still an open matte-quality item.
