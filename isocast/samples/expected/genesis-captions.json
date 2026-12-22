@@ -1,0 +1,94 @@
+{
+  "source": "/Users/balupton/Projects/vibes/isocast/samples/genesis-reading-720p.m4v",
+  "source_language": "en",
+  "target_language": "id",
+  "total_seconds": 28.16,
+  "asr": {
+    "seconds": 5.14,
+    "model": "<SCRATCH_VOLUME>/Projects/isocast/models/whisper/ggml-small.en-q5_1.bin"
+  },
+  "translation": {
+    "seconds": 8.04,
+    "model": "Helsinki-NLP/opus-mt-en-id"
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.96,
+      "text": "All right, and this is me moving around while I read the first chapter of Genesis as a test",
+      "translation": "Baiklah, dan ini adalah saya bergerak di sekitar sementara saya membaca bab pertama dari Kejadian sebagai tes"
+    },
+    {
+      "start": 10.96,
+      "end": 13.74,
+      "text": "of the audio functionality.",
+      "translation": "dari fungsi audio."
+    },
+    {
+      "start": 13.74,
+      "end": 18.8,
+      "text": "So let me just close the door in the background.",
+      "translation": "Jadi biarkan aku hanya menutup pintu di latar belakang."
+    },
+    {
+      "start": 18.8,
+      "end": 24.8,
+      "text": "So testing me moving far away and then closer, I was doing some construction work.",
+      "translation": "Jadi menguji saya bergerak jauh dan kemudian lebih dekat, saya melakukan beberapa pekerjaan konstruksi."
+    },
+    {
+      "start": 24.8,
+      "end": 27.16,
+      "text": "That's why my shirt is dirty.",
+      "translation": "Itu sebabnya bajuku kotor."
+    },
+    {
+      "start": 27.16,
+      "end": 33.84,
+      "text": "So in the beginning when God created the heavens and the earth, the earth was a formless void",
+      "translation": "(Maka pada permulaannya) yaitu mulai dari permulaannya (ketika Allah menciptakan langit dan bumi) artinya menciptakan keduanya tanpa ada contoh yang mendahuluinya."
+    },
+    {
+      "start": 33.84,
+      "end": 40.26,
+      "text": "and darkness covered the face of the deep while a wind from God swept over the face",
+      "translation": "dan kegelapan menutupi wajah dari dalam sementara angin dari Allah menyapu wajah"
+    },
+    {
+      "start": 40.26,
+      "end": 42.16,
+      "text": "of the waters.",
+      "translation": "dari air."
+    },
+    {
+      "start": 42.16,
+      "end": 49.4,
+      "text": "Then God said, \"Let there be light and there was light.\"",
+      "translation": "Lalu Tuhan berkata, \"Jadilah terang dan ada cahaya.\""
+    },
+    {
+      "start": 49.4,
+      "end": 55.86,
+      "text": "And God saw that the light was good and God separated the light from the darkness.",
+      "translation": "Dan Tuhan melihat bahwa cahaya itu baik dan Allah memisahkan cahaya dari kegelapan."
+    },
+    {
+      "start": 55.86,
+      "end": 61.54,
+      "text": "God called the light day and the darkness he called night and there was an evening",
+      "translation": "Tuhan menyebut siang terang dan kegelapan yang ia sebut malam dan ada malam"
+    },
+    {
+      "start": 61.54,
+      "end": 64.08,
+      "text": "and there was a morning the first day.",
+      "translation": "dan ada pagi hari pertama."
+    },
+    {
+      "start": 64.08,
+      "end": 69.44,
+      "text": "All right, so I'll leave that there and we'll see what it comes up with.",
+      "translation": "Baiklah, jadi aku akan meninggalkan di sana dan kita akan melihat apa yang muncul dengan."
+    }
+  ]
+}
