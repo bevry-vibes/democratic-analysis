@@ -23,4 +23,8 @@ The proxy transcode used `avconvert --preset PresetAppleM4V720pHD`. It keeps the
 - Use `genesis-reading-720p.m4v` with `genesis-1-1-to-5.txt` for transcription, translation, caption, and dubbing tests. The transcript comes from the Vatican website: https://www.vatican.va/archive/bible/genesis/documents/bible_genesis_en.html
 - Use `avatar.jpeg` as the fallback avatar and as the avatar image inside the circular spectrum.
 
+## Expected outputs
+
+See [`expected/README.md`](expected/README.md) for the measured caption, translation, and Indonesian dubbing outputs made from the Genesis reading.
+
 Do not edit the originals or the proxies. Copy a sample to a scratch path before any transformation.
