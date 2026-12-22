@@ -1,0 +1,59 @@
+# Live pipeline evidence (M1 Mac mini, 2026-12-23)
+
+These runs used `examples/speaker-stage/floating.toml` and `floating-toggles.json` with the debug engine unless a run says release. The sidecar command was `uv run isocast-sidecar stage ../examples/speaker-stage/floating-toggles.json --port 8789 --live --audio-target reading --work <work>`. The pipeline waited for `[live] ready` before recording started.
+
+## Live captions and translation
+
+From the live run log (Whisper server warm, OPUS-MT loaded once):
+
+| Utterance | Duration | ASR | MT | English | Indonesian |
+| --- | --- | --- | --- | --- | --- |
+| `utt-00001.wav` | 6.00 s | 811 ms | 418 ms | Alright, and this is me moving around while I read | Baiklah, dan ini adalah saya bergerak sekitar sementara saya membaca |
+| `utt-00002.wav` | 3.16 s | 667 ms | 178 ms | read the first chapter of Genesis. | baca pasal pertama Kejadian. |
+| `utt-00003.wav` | 3.38 s | 653 ms | 182 ms | as a test of the audio functionality. | sebagai tes fungsionalitas audio. |
+| `utt-00004.wav` | 0.94 s | 609 ms | 118 ms | So... | Jadi... |
+| `utt-00005.wav` | 2.62 s | 621 ms | 163 ms | Let me just close the door. | Biar kututup pintunya. |
+| `utt-00006.wav` | 6.00 s | 580 ms | 462 ms | in the background, so testing me moving far away, and then closer, I was doing. | di latar belakang, sehingga menguji saya bergerak jauh, dan kemudian lebih dekat, saya lakukan. |
+| `utt-00007.wav` | 2.88 s | 512 ms | 223 ms | construction work that's why my shirt is dirty. | pekerjaan konstruksi itulah sebabnya bajuku kotor. |
+
+The caption keys changed in the live setup text items within the same run (for example `en='Alright, and this is me moving around while I read'` / `id='Baiklah, dan ini adalah saya bergerak sekitar sementara saya membaca'` at 0.88 s into the poll). With 0.45 s of VAD silence, ASR of 0.5–0.8 s, and MT of 0.1–0.5 s, caption latency is about 1.2–1.8 s after each utterance.
+
+Warm-up: `whisper-server` became healthy in 0.42–1.26 s; loading OPUS-MT took 4.2–7.0 s including PyTorch/Transformers initialization. The live panel is available immediately during warm-up.
+
+## Live dubbing: replaces original dialogue
+
+Toggles set before recording: `dubbing=on`, `dub_replaces_original=on`. The panel patched `reading` to muted and `dub` to unmuted; the live worker used the `reading` source tap before the mix, so captions and translations continued while the original was muted.
+
+Generated dub files (48 kHz mono WAV from `say -v Damayanti`):
+
+- `dub-00001.wav`, 5.40 s, say 1176 ms
+- `dub-00002.wav`, 2.33 s, say 911 ms
+- `dub-00003.wav`, 2.72 s, say 925 ms
+- `dub-00004.wav`, 0.71 s, say 874 ms
+- `dub-00005.wav`, 1.72 s, say 892 ms
+
+Recorded program audio (13.0 s, RMS 0.122, peak 0.725) matched the generated Indonesian clips at normalized correlations 0.943 at 1.53 s, 0.928 at 3.90 s, 0.408 at 7.67 s, and 1.000 at 8.77 s. The best original-English correlation in sampled windows was 0.355 or lower (values −0.199, 0.355, −0.253). With this configuration the setup showed `reading muted=True`, `dub muted=False`.
+
+## Live dubbing: additional audio track
+
+With only `dubbing=on` (replace off), the setup showed `reading muted=False`, `dub muted=False`. Recorded program audio (12.0 s, RMS 0.122, peak 1.0) matched the original reading at normalized correlation 0.695 on an early window and matched generated dub clips at 0.915 at 1.67 s, 0.962 at 4.10 s, 0.472 at 7.90 s, and 0.984 at 8.97 s. Both dialogues were present in the program mix.
+
+## Notes and limits
+
+- The stock `speaker-sample-720p.m4v` fixture is near-silent (RMS 0.005; no speech). In a two-speaker live test, speaker B (reading sample) produced captions and dubs normally while speaker A produced no transcript from its silent audio. Patching speaker A's files to the reading sample before starting the live stage made both speaker tracks caption and dub correctly with one shared Whisper server and translator.
+- Dubbing synthesis starts after ASR and translation complete, so live dub audio arrives roughly 2.5–3.5 s after the original utterance ends. It is usable for a preview and not lip-sync quality.
+- `recording.iso.source_audio` locks its assigned source files during a recording. The floating and multi setups therefore do not map their live dub source into an ISO track; `dub.toml` remains the offline ISO routing example.
+- OPUS-MT is the default live translator and loads once. The optional `--live-translator foundation` path calls the Apple Foundation Models helper per utterance; it is slower to wake and is not the default. The offline `translate --backend foundation` run remains the measured Foundation comparison (19.48 s for 13 segments).
+
+## Release engine validation (final source)
+
+With `/Users/balupton/.cargo/target/release/isocast` on 2026-12-23 and `floating.toml`, a 11 s recording ran with `stage --live --audio-target reading`, `dubbing=on`, and `dub_replaces_original=on`. Ready line: `whisper=1035ms translator=9083ms`. Log excerpt:
+
+- `utt-00001.wav` dur=6.00 s, asr=515 ms, mt=455 ms: `Alright, and this is me moving around while I read` → `Baiklah, dan ini adalah saya bergerak sekitar sementara saya membaca`
+- `utt-00002.wav` dur=3.16 s, asr=581 ms, mt=205 ms: `read the first chapter of Genesis.` → `baca pasal pertama Kejadian.`
+- `utt-00003.wav` dur=3.38 s, asr=601 ms, mt=192 ms: `as a test of the audio functionality.` → `sebagai tes fungsionalitas audio.`
+- `utt-00004.wav` dur=0.94 s, asr=536 ms, mt=132 ms: `So...` → `Jadi...`
+- `utt-00005.wav` dur=2.62 s, asr=560 ms, mt=171 ms: `Let me just close the door.` → `Biar kututup pintunya.`
+
+Generated clips `dub-00001.wav`–`dub-00005.wav` (48 kHz WAV, 5.4 s / 2.33 s / 2.72 s / 0.71 s / 1.72 s; say 1.41 s / 1.01 s / 1.03 s / 0.95 s / 0.96 s). Recorded program audio (11.0 s, RMS 0.122, peak 0.725) matched generated clips at normalized correlation 0.924 at 2.70 s, 0.453 at 4.93 s, 1.000 at 5.93 s, and 1.000 at 9.03 s (clip 1 overlapped the pre-recording period; original-English best correlation stayed at 0.219 or below). Caption keys changed live in the setup polling loop: first English/Indonesian pair at 0.31 s into recording, then further pairs at 1.15 s, 3.95 s, 5.07 s, and 8.16 s, with clearing in between.
+

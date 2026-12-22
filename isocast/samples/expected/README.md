@@ -8,11 +8,15 @@ These files are generated from `samples/genesis-reading-720p.m4v` by the local s
 | `genesis-verses.json` | Five clean verse lines with start times and Indonesian translations | Derived from the Vatican Genesis 1:1-5 text and the translated segments |
 | `genesis-1-1-id.wav` | First Indonesian verse rendered by Chatterbox-TTS-Indonesian | `sidecar/scripts/render_chatterbox.py`, 4.08 s at 24 kHz mono, 31.1 s generation |
 | `genesis-id-dub.wav` | Full five-verse Indonesian dub track, 63.40 s at 24 kHz mono | Same script; 219.9 s total CPU time including 48.2 s model load |
+| `genesis-id-dub-48k.wav` | 48 kHz playback copy of the full dub track used by `floating.toml` and `multi.toml` | `afconvert -f WAVE -d LEI16@48000 samples/expected/genesis-id-dub.wav samples/expected/genesis-id-dub-48k.wav` |
+| `genesis-1-1-id-48k.wav` | 48 kHz playback copy of the first verse dub clip | Same conversion from `genesis-1-1-id.wav` |
+| `live-pipeline.md` | Measured live captions, translation, live dubbing, additional-track, and multi-speaker live evidence | Runs with `isocast-sidecar stage ... --live` and `isocast listen`; see the file |
 | `genesis-foundation-captions.json` | Same 13 segments translated by on-device Apple Foundation Models | `cd sidecar && uv run isocast-sidecar translate ../samples/expected/genesis-captions.json --out ../samples/expected/genesis-foundation-captions.json --backend foundation --work <SCRATCH_VOLUME>/Projects/isocast/experiments/apple/work`; 19.48 s total |
 | `apple-vision-bench.json` | Warm Apple Vision face and person-segmentation timings on one 1280×720 frame | `swift sidecar/apple/vision_probe.swift <frame.jpg> <mask.png> --quality accurate --warm 1 --runs 6 --metrics samples/expected/apple-vision-bench.json`; face 9.92 ms mean, segmentation 72.27 ms mean |
 | `floating-face.jpg` | Release frame of the single floating face circle with original background and spectrum ring | `examples/speaker-stage/floating.toml`, `isocast frame --width 1280` |
 | `floating-avatar.jpg` | Avatar fallback covering the floating circle when the face is lost | Same scene with a 0.95 face threshold |
-| `floating-full-matte.jpg` | Full-frame `full` scene with background removal only | Same setup switched to scene `full` |
+| `floating-full-matte.jpg` | `full` scene combining background removal with face crop/zoom | Same setup switched to scene `full`, both toggles on |
+| `floating-full-matte-wide.jpg` | `full` scene with background removal only (face crop toggled off) | Same setup, `face_crop` toggled off |
 | `multi.jpg` | Two-speaker floating circle stage with two rings and four caption items | `examples/speaker-stage/multi.toml`, release engine, `isocast frame --width 1280` |
 | `multi-avatar-b.jpg` | Speaker B showing its avatar fallback while speaker A keeps its face circle | Same setup with only speaker B's face threshold raised to 0.95 |
 
