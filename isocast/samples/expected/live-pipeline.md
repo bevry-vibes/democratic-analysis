@@ -64,3 +64,11 @@ Generated clips `dub-00001.wav`–`dub-00005.wav` (48 kHz WAV, 5.4 s / 2.33 s / 
 ## Matte threshold refinement
 
 `matte` now has a `threshold` field (default 0.5, sample setups 0.60) applied in the shader as `smoothstep(threshold - feather, threshold + feather, raw)`. Raising it from 0.5 removes low-confidence background haze but can cut hair/details; 0.68 caused visible holes on highlights in a live test, so 0.60 is used. A residual hair halo remains and is still an open matte-quality item.
+
+## Optional Siri voice path (verified with English voice)
+
+On this M1 `say-voice --list` showed English Siri voices (Catherine, Riya, Akash, etc.) and `say-voice --list --locale id` was empty, so no Indonesian Siri voice is installed. The new `--dub-engine siri` path was tested end-to-end with English target language and `--dub-voice catherine`: `[dub] dub-00001.wav engine=siri voice=catherine time=5016ms` (cold, including Swift startup and voice load) and `[dub] dub-00002.wav engine=siri voice=catherine time=1613ms`; both 48 kHz WAVs were patched into the live `dub` source while `reading` was muted. After installing an Indonesian Siri voice, `--dub-engine siri --dub-voice "indonesia 1"` (or its identifier) becomes available; otherwise `say -v Damayanti` remains the default.
+
+## Optional Apple Vision matte backend
+
+`matte.backend = "vision"` runs `vision_matte_service.swift` in a persistent Swift process (320×180 BGRA in, 192×192 alpha out). Avatar unit test: center 255, corner 0. Helper timings: cold first frame 1610 ms, warm 59 ms. Release 9 s full-scene run: 270 frames/file, 0 dropped frames, 0 audio dropouts; daemon 47–51% CPU and 197–199 MB RSS, helper 18% CPU and 277 MB RSS. PP-HumanSeg run was 45–51% CPU and 214–216 MB RSS with the same frame counts. Vision preserved a little more hair/poster detail; both still show a poster/wall halo. Details in `sidecar/apple/README.md` and `samples/expected/apple-vision-matte-bench.json`.

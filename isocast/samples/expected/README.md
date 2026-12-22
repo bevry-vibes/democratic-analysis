@@ -17,9 +17,13 @@ These files are generated from `samples/genesis-reading-720p.m4v` by the local s
 | `floating-avatar.jpg` | Avatar fallback covering the floating circle when the face is lost | Same scene with a 0.95 face threshold |
 | `floating-full-matte.jpg` | `full` scene combining background removal with face crop/zoom | Same setup switched to scene `full`, both toggles on |
 | `floating-full-matte-wide.jpg` | `full` scene with background removal only (face crop toggled off) | Same setup, `face_crop` toggled off |
+| `floating-full-matte-vision.jpg` | `full` scene with background removal + face crop using the optional Apple Vision matte backend | Temporary copy of `floating.toml` with matte `backend = "vision"`, release engine |
+| `apple-vision-matte-bench.json` | Vision helper cold/warm timings, mask correlation, and release CPU/RSS/frame comparison with PP-HumanSeg | Measured 2026-12-23; see `sidecar/apple/README.md` |
 | `multi.jpg` | Two-speaker floating circle stage with two rings and four caption items | `examples/speaker-stage/multi.toml`, release engine, `isocast frame --width 1280` |
 | `multi-avatar-b.jpg` | Speaker B showing its avatar fallback while speaker A keeps its face circle | Same setup with only speaker B's face threshold raised to 0.95 |
 
 The caption sidecar's full Whisper + OPUS-MT run took 28.16 s for 73.5 s of source audio on the M1. The optional Foundation translator took 19.48 s for the same 13 segments and gave cleaner verse text; see `sidecar/apple/README.md`. The TTS run is too slow for live dubbing and is useful for offline/post-production tests.
+
+The optional `--dub-engine siri` live dubbing path was verified with the installed English Siri voice `catherine` (first clip 5.0 s cold, second 1.6 s; WAVs patched into `dub`). No Indonesian Siri voice is installed on this machine, so `say -v Damayanti` remains the Indonesian default; see `sidecar/apple/README.md`.
 
 A clean release run of `multi.toml` on 2026-12-23 recorded 12.0 s: 360 frames per file for both ISO files and the program, 0 dropped frames, 0 audio dropouts, about 39–43% of one CPU core, and about 208–218 MB resident memory on the final release build.
