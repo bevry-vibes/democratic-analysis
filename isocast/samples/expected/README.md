@@ -15,9 +15,9 @@ These files are generated from `samples/genesis-reading-720p.m4v` by the local s
 | `apple-vision-bench.json` | Warm Apple Vision face and person-segmentation timings on one 1280×720 frame | `swift sidecar/apple/vision_probe.swift <frame.jpg> <mask.png> --quality accurate --warm 1 --runs 6 --metrics samples/expected/apple-vision-bench.json`; face 9.92 ms mean, segmentation 72.27 ms mean |
 | `floating-face.jpg` | Release frame of the single floating face circle with original background and spectrum ring | `examples/speaker-stage/floating.toml`, `isocast frame --width 1280` |
 | `floating-avatar.jpg` | Avatar fallback covering the floating circle when the face is lost | Same scene with a 0.95 face threshold |
-| `floating-full-matte.jpg` | `full` scene combining background removal with face crop/zoom | Same setup switched to scene `full`, both toggles on |
-| `floating-full-matte-wide.jpg` | `full` scene with background removal only (face crop toggled off) | Same setup, `face_crop` toggled off |
-| `floating-full-matte-vision.jpg` | `full` scene with background removal + face crop using the optional Apple Vision matte backend | Temporary copy of `floating.toml` with matte `backend = "vision"`, release engine |
+| `floating-full-matte.jpg` | `full` scene combining MODNet background removal with aspect-preserving face crop/zoom | `floating.toml` `full` scene, release engine, both toggles on |
+| `floating-full-matte-wide.jpg` | `full` scene with MODNet background removal only (face crop toggled off) | Same setup, `face_crop` toggled off |
+| `floating-full-matte-vision.jpg` | `full` scene with background removal + aspect-preserving face crop using the optional Apple Vision matte backend (comparison; keeps more halo) | Temporary copy of `floating.toml` with matte `backend = "vision"`, release engine |
 | `apple-vision-matte-bench.json` | Vision helper cold/warm timings, mask correlation, and release CPU/RSS/frame comparison with PP-HumanSeg | Measured 2026-12-23; see `sidecar/apple/README.md` |
 | `multi.jpg` | Two-speaker floating circle stage with two rings and four caption items | `examples/speaker-stage/multi.toml`, release engine, `isocast frame --width 1280` |
 | `multi-avatar-b.jpg` | Speaker B showing its avatar fallback while speaker A keeps its face circle | Same setup with only speaker B's face threshold raised to 0.95 |
@@ -25,5 +25,7 @@ These files are generated from `samples/genesis-reading-720p.m4v` by the local s
 The caption sidecar's full Whisper + OPUS-MT run took 28.16 s for 73.5 s of source audio on the M1. The optional Foundation translator took 19.48 s for the same 13 segments and gave cleaner verse text; see `sidecar/apple/README.md`. The TTS run is too slow for live dubbing and is useful for offline/post-production tests.
 
 The optional `--dub-engine siri` live dubbing path was verified with the installed English Siri voice `catherine` (first clip 5.0 s cold, second 1.6 s; WAVs patched into `dub`). No Indonesian Siri voice is installed on this machine, so `say -v Damayanti` remains the Indonesian default; see `sidecar/apple/README.md`.
+
+Default full-scene MODNet release run on 2026-12-23: 9.0 s, 270 frames per file, 0 dropped frames, 0 audio dropouts; daemon 12–24% CPU and ~213–215 MB RSS, ONNX Runtime helper 171–196% CPU and ~115–117 MB RSS. See `sidecar/apple/README.md`.
 
 A clean release run of `multi.toml` on 2026-12-23 recorded 12.0 s: 360 frames per file for both ISO files and the program, 0 dropped frames, 0 audio dropouts, about 39–43% of one CPU core, and about 208–218 MB resident memory on the final release build.
