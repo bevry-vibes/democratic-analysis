@@ -93,3 +93,20 @@ The live default changed from macOS `say` to the open-weight `--dub-engine arbo`
 - Swapped temp setup (Speaker A reading, Speaker B near-silent): logged `[active] speaker=Speaker A`; `samples/expected/multi-active-a.jpg` shows the mirror image; 240 frames per file, 0 drops, 0 audio dropouts.
 - Two temp audio-only sources with speech on A for 4 s then B for 4 s: one run logged `[active] speaker=Speaker A`, then `[active] speaker=Speaker B`, then `[active] speaker=none` on shutdown.
 - No shared-mic diarization: each speaker needs a separate audio source tap.
+
+
+## Interim (partial) captions (2026-12-23)
+
+While VAD speech is still in progress, `LiveAudioTap` writes a raw 48 kHz mono clip every `--partial-interval` seconds (default 0.9 s, starting after 0.9 s of speech; 0 disables). `LiveCaptioner`/`LiveMultiCaptioner` prioritize finalized utterances, otherwise process only the newest partial clip (48k→16k `afconvert`, warm Whisper, OPUS-MT) and discard late results via a per-track publish sequence number. The caption loop runs non-blocking so partials and clear timers are serviced between utterances.
+
+Release run (`floating.toml`, 12 s, `--audio-target reading`, dubbing off): ready `whisper=1051ms translator=4665ms dub=arbo:nina`. Log excerpt:
+
+- `utt-00001`: ASR 457 ms, MT 306 ms — `Alright, and this is me moving around while I read` → `Baiklah, dan ini adalah saya bergerak sekitar sementara saya membaca`
+- `partial dur=1.82s asr=446ms mt=118ms`: `Read the first chapter.` → `Baca bab pertama.`
+- `partial dur=2.72s asr=466ms mt=184ms`: `Read the first chapter of Genesis.` → `Bacalah pasal pertama buku Kejadian.`
+- `utt-00002`: `read the first chapter of Genesis.` → `baca pasal pertama Kejadian.`
+- `partial dur=0.96s` `as a 10.`; `dur=1.86s` `as a test of the order.`; `dur=2.76s` `as a test of the audio function.` → finals `as a test of the audio functionality.` → `sebagai tes fungsionalitas audio.`
+- `partial dur=1.00s` `Let me just close.` → `Biar aku tutup dulu.`; `dur=1.98s` `Let me just close the-` → `Biar aku tutup...`; final `Let me just close the door.` → `Biar kututup pintunya.`
+- Counts: 9 partials, 5 finals, 0 failures; partial ASR 426–466 ms, partial MT 99–184 ms; final ASR 414–480 ms, final MT 108–173 ms; 360 frames per file, 0 dropped frames, 0 audio dropouts, 0 leftover partial files, 0 orphans. `samples/expected/floating-partial.jpg` shows the interim caption on screen at 2.6 s into the recording.
+
+Multi-speaker run (9 s, both sources on the reading fixture, `multi-toggles.json`): 7 partials and 8 finalized utterances across Speakers A and B, 0 failures, 0 leftover partial files, 0 orphans; `[active] speaker=Speaker A` then `none` on shutdown. Partials are best-effort in multi-speaker mode when both speakers talk at once.

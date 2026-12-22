@@ -17,6 +17,7 @@ These files are generated from `samples/genesis-reading-720p.m4v` by the local s
 | `floating-avatar.jpg` | Avatar fallback covering the floating circle when the face is lost | Same scene with a 0.95 face threshold |
 | `floating-full-matte.jpg` | `full` scene combining MODNet background removal with aspect-preserving face crop/zoom | `floating.toml` `full` scene, release engine, both toggles on |
 | `floating-full-matte-wide.jpg` | `full` scene with MODNet background removal only (face crop toggled off) | Same setup, `face_crop` toggled off |
+| `floating-partial.jpg` | Interim caption visible while the speaker is still talking (`Read the first chapter.` / `Baca bab pertama.`) | Release engine, live sidecar with default 0.9 s partial interval, captured 2.6 s into a 12 s recording |
 | `floating-full-matte-vision.jpg` | `full` scene with background removal + aspect-preserving face crop using the optional Apple Vision matte backend (comparison; keeps more halo) | Temporary copy of `floating.toml` with matte `backend = "vision"`, release engine |
 | `apple-vision-matte-bench.json` | Vision helper cold/warm timings, mask correlation, and release CPU/RSS/frame comparison with PP-HumanSeg | Measured 2026-12-23; see `sidecar/apple/README.md` |
 | `multi.jpg` | Two-speaker floating circle stage with two rings and four caption items | `examples/speaker-stage/multi.toml`, release engine, `isocast frame --width 1280` |
