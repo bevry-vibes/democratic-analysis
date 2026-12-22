@@ -23,6 +23,8 @@ These files are generated from `samples/genesis-reading-720p.m4v` by the local s
 | `multi.jpg` | Two-speaker floating circle stage with two rings and four caption items | `examples/speaker-stage/multi.toml`, release engine, `isocast frame --width 1280` |
 | `multi-avatar-b.jpg` | Speaker B showing its avatar fallback while speaker A keeps its face circle | Same setup with only speaker B's face threshold raised to 0.95 |
 | `multi-active-b.jpg` | Active-speaker emphasis: Speaker B speaking at full color while Speaker A is dimmed | Live sidecar run on stock `multi.toml` (Speaker B reading, A silent), release engine |
+| `multi-full.jpg` | Two-speaker `multi-full` scene: both speakers as MODNet cutouts in 16:9 cells with both caption pairs | Release engine, `multi.toml` `scene multi-full --cut`, `isocast frame --width 1280` (7 s run, 210 frames/file, 0 drops) |
+| `multi-full-off.jpg` | Same `multi-full` scene after toggling `background_removal` off: full rectangular frames over the background, no distortion | Live sidecar toggle while recording (8 s run, 240 frames/file, 0 drops) |
 | `multi-active-a.jpg` | Active-speaker emphasis mirrored: Speaker A speaking at full color, Speaker B dimmed | Temp `multi.toml` copy with Speaker A on the reading fixture, live sidecar, release engine |
 
 The caption sidecar's full Whisper + OPUS-MT run took 28.16 s for 73.5 s of source audio on the M1. Live dubbing now defaults to open-weight ArboTTS (Nina/Omar): warm synthesis 29–405 ms per clip in the 15 s live run, versus 0.9–1.8 s for macOS `say`. The optional Foundation translator took 19.48 s for the same 13 segments and gave cleaner verse text; see `sidecar/apple/README.md`. The TTS run is too slow for live dubbing and is useful for offline/post-production tests.
