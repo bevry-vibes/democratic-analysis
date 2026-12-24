@@ -1,5 +1,7 @@
 # Live pipeline evidence (M1 Mac mini, 2026-12-23)
 
+> **Historical sidecar-era evidence.** Collected before the native speech migration. The Python sidecar, toggle JSON configs, HTTP stage panel, `isocast-sidecar` commands and `dub` media-file patching were removed on 2026-12-24; current runs use the native `isocast-speech` filters and dub audio bus described in [examples/speaker-stage/README.md](../../examples/speaker-stage/README.md).
+
 These runs used `examples/speaker-stage/floating.toml` and `floating-toggles.json` with the debug engine unless a run says release. The sidecar command was `uv run isocast-sidecar stage ../examples/speaker-stage/floating-toggles.json --port 8789 --live --audio-target reading --work <work>`. The pipeline waited for `[live] ready` before recording started.
 
 ## Live captions and translation

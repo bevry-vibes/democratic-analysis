@@ -1,5 +1,7 @@
 # Expected outputs
 
+> **Historical sidecar-era evidence.** These files were produced before the native speech migration; the `sidecar/` tree, `uv`, `isocast-sidecar` and toggle JSON files were removed on 2026-12-24. Commands below are kept as provenance and baselines, not current run instructions.
+
 These files are generated from `samples/genesis-reading-720p.m4v` by the local sidecar on the M1 Mac mini.
 
 | File | What it is | How it was made |
