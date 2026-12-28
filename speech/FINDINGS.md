@@ -32,13 +32,13 @@ Sources: [Artificial Analysis open-weights leaderboard](https://artificialanalys
 
 ## Democratic AI catalogue coverage (2026-12-29)
 
-The [Democratic AI catalogue](https://democratic-ai.bevry.me) now records **28 models tagged `task:speech-synthesis`**. The showdown above evaluated 12 engines, but most predate the catalogue's 90-day window; only Fish Audio's S2 Pro is represented in the catalogue, as Drama 3's previous release. This section maps every current root to this project so a model cannot fall between the two records. Each model name links to its catalogue page, which carries the Hugging Face card and licence evidence.
+The [Democratic AI catalogue](https://democratic-ai.bevry.me) now records **38 models tagged `task:speech-synthesis`**. The showdown above evaluated 12 engines, but most predate the catalogue's 90-day window; only Fish Audio's S2 Pro is represented in the catalogue, as Drama 3's previous release. This section maps every current root to this project so a model cannot fall between the two records. Each model name links to its catalogue page, which carries the Hugging Face card and licence evidence.
 
-The 29 December sweep added six roots: LongCat-AudioDiT2 AR 2.5B and NAR 3.5B, Trelis Streaming Text-to-Speech 1, 1 EN, and 2, and ZONOS3-Small. Three older roots (Ming-flash-omni-2.0 and the two Ming-UniAudio records) left the 90-day window.
+The 29 December sweep added six roots: LongCat-AudioDiT2 AR 2.5B and NAR 3.5B, Trelis Streaming Text-to-Speech 1, 1 EN, and 2, and ZONOS3-Small. Three older roots (Ming-flash-omni-2.0 and the two Ming-UniAudio records) left the 90-day window. The bookmark catch-up added ten more: Inflect Atom, Micro and Mini v3, Reverb-TTS, AmphionLive 1.0 0.6B/1.7B/4B/9B and Talker, and open-cuddle 4B.
 
 Status meanings: **candidate** = English or multilingual TTS that could plausibly render the app's word audio on this Mac and has not been auditioned; **blocked** = direct TTS but outside the CPU/Metal constraint; **not standalone TTS** = an audio LLM, speech-to-speech model, or editor whose synthesis path is conversational rather than text-to-clip; **wrong language** = no English; **component** = not a TTS model.
 
-### Direct candidates (17)
+### Direct candidates (21)
 
 | Model | Params | Licence | Languages | Status for Sumba Bisa |
 | --- | --- | --- | --- | --- |
@@ -58,9 +58,13 @@ Status meanings: **candidate** = English or multilingual TTS that could plausibl
 | [Streaming Text-to-Speech 1](https://democratic-ai.bevry.me/models/streaming-text-to-speech-1/) | ~0.6B Qwen3-TTS base | Apache-2.0 | 6 languages incl. en | **candidate** — real-time clocked streaming, zero-shot cloning; Mac runtime unverified |
 | [Streaming Text-to-Speech 1 EN](https://democratic-ai.bevry.me/models/streaming-text-to-speech-1-en/) | ~0.6B Qwen3-TTS base | Apache-2.0 | en | **candidate** — English streaming model, zero-shot cloning; Mac runtime unverified |
 | [Streaming Text-to-Speech 2](https://democratic-ai.bevry.me/models/streaming-text-to-speech-2/) | ~1.7B Qwen3-TTS base | Apache-2.0 | 6 languages incl. en | **candidate** — v2.1 streaming with 24 built-in voices and cloning; Mac runtime unverified |
+| [Inflect Atom v3](https://democratic-ai.bevry.me/models/inflect-atom-v3/) | 157K | Apache-2.0 | en | **candidate** — smallest Inflect v3 checkpoint; English multi-speaker; Mac runtime unverified |
+| [Inflect Micro v3](https://democratic-ai.bevry.me/models/inflect-micro-v3/) | 11.79M | Apache-2.0 | en | **candidate** — compact English multi-speaker TTS; Mac runtime unverified |
+| [Inflect Mini v3](https://democratic-ai.bevry.me/models/inflect-mini-v3/) | 34.31M | Apache-2.0 | en | **candidate** — six voices, 24 kHz; Mac runtime unverified |
+| [Reverb-TTS](https://democratic-ai.bevry.me/models/reverb-tts/) | 297M | CC-BY-NC-4.0 | en, de, fr, es, it, pl, pt | **candidate** — zero-shot voice cloning, 21.6× realtime on an M4 Pro per card; promising local candidate |
 | [Drama 3](https://democratic-ai.bevry.me/models/drama-3/) | 35.9B | Fish Audio research licence | multilingual incl. en | **blocked** — 35.9B, GPU-class; its S2 Pro predecessor was eliminated here for having no usable CPU runtime |
 
-### Not standalone TTS (8)
+### Not standalone TTS (13)
 
 These are audio models in the catalogue, but their synthesis path is a conversation, an audio-language response, or an editing operation — not a text-to-clip engine that can render a word list.
 
@@ -74,14 +78,20 @@ These are audio models in the catalogue, but their synthesis path is a conversat
 | [LFM2.5-Audio-1.5B](https://democratic-ai.bevry.me/models/lfm2-5-audio-1-5b/) | 1.5B | LFM1.0 | en | **not standalone TTS** — speech-to-speech audio model with CPU GGUFs |
 | [Ming-3.0-audio-flash](https://democratic-ai.bevry.me/models/ming-3-0-audio-flash/) | 128B | MIT | en, zh | **not standalone TTS** — audio-language model with optional synthesized replies |
 | [ZONOS3-Small](https://democratic-ai.bevry.me/models/zonos3-small/) | 61B total / 3.9B active | Apache-2.0 | 100+ speech languages | **not standalone TTS** — unified audio-language model covering TTS, ASR, and audio understanding |
+| [AmphionLive-1.0 0.6B](https://democratic-ai.bevry.me/models/amphionlive-1-0-0-6b/) | 0.6B | Apache-2.0 | multilingual | **not standalone TTS** — full-duplex speech interaction model |
+| [AmphionLive-1.0 1.7B](https://democratic-ai.bevry.me/models/amphionlive-1-0-1-7b/) | 1.7B | Apache-2.0 | multilingual | **not standalone TTS** — full-duplex speech interaction model |
+| [AmphionLive-1.0 4B](https://democratic-ai.bevry.me/models/amphionlive-1-0-4b/) | 4B | Apache-2.0 | multilingual | **not standalone TTS** — full-duplex speech interaction model |
+| [AmphionLive-1.0 9B](https://democratic-ai.bevry.me/models/amphionlive-1-0-9b/) | 9B | Apache-2.0 | multilingual | **not standalone TTS** — full-duplex speech interaction model |
+| [open-cuddle 4B](https://democratic-ai.bevry.me/models/open-cuddle-4b/) | 4B | Apache-2.0 | en | **not standalone TTS** — full-duplex speech-to-speech research preview from Haru-4B |
 
-### Wrong language or component (3)
+### Wrong language or component (4)
 
 | Model | Params | Licence | Languages | Status for Sumba Bisa |
 | --- | --- | --- | --- | --- |
 | [Egyptian Arabic TTS Research](https://democratic-ai.bevry.me/models/egyptian-arabic-tts-research/) | 2.3B | CC-BY-NC-4.0 | ar (Cairene) | **wrong language** — Arabic only |
 | [Underdog-Woof-Japanese](https://democratic-ai.bevry.me/models/underdog-woof-japanese/) | 40.5 MB | Underdog non-commercial | ja | **wrong language** — Japanese only |
 | [Higgs Audio v2 tokenizer](https://democratic-ai.bevry.me/models/higgs-audio-v2-tokenizer/) | 201M | Boson research licence | n/a | **component** — audio tokenizer, not a TTS model |
+| [AmphionLive-1.0 Talker](https://democratic-ai.bevry.me/models/amphionlive-1-0-talker/) | 2.2B | Apache-2.0 | multilingual | **component** — shared streaming speech-synthesis component for AmphionLive |
 
 ### Next auditions
 

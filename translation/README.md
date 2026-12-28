@@ -4,7 +4,7 @@ A survey of AI models for translation between Indonesian (`id`) and English (`en
 A small Deno harness scores the models.
 
 - 📊 **[docs/model-survey.md](docs/model-survey.md)** — the survey: candidates, licences, published quality, hardware sizing, runtimes, evaluation options and the measured results from this repo.
-  It now covers all nine translation roots in the [Democratic AI](https://democratic-ai.bevry.me) catalogue, including Hy-MT3-30B-A3B and its 1.8B/7B siblings.
+  It now covers all ten translation roots in the [Democratic AI](https://democratic-ai.bevry.me) catalogue: nine in the Indonesian id-en candidate set, including Hy-MT3-30B-A3B and its 1.8B/7B siblings, plus versorMT-EU10 for ten EU languages.
 - 🇮🇩 **[docs/indonesian-notes.md](docs/indonesian-notes.md)** — linguistic/pipeline checklist (register, reduplication, `-nya`, numbers, entities, do-not-translate lists).
 - 🌐 **[the results site](https://translation-comparison-en-id.bevry.workers.dev)** — the canonical rendered results: per-direction run tables (Quality | Token survival toggle), category chrF, the current model recommendation, and the verbatim prompts — served from a Cloudflare Worker; data generated at deploy time by `cd site && deno task data` from the committed results.
 - 📖 **[results/README.md](results/README.md)** — how to interpret the results (comparability rules, field dictionary) and how to replicate a run.

@@ -6,7 +6,7 @@ Shelved on 2026-12-29. No evaluation work is active. Resume only at the owner's 
 
 ### Translation (`translation/`)
 
-- The survey covers all nine `task:translation` roots in the Democratic AI catalogue.
+- The survey covers all ten `task:translation` roots in the Democratic AI catalogue. Nine are in the Indonesian id-en set; versorMT-EU10 covers ten EU languages and has no Indonesian.
 - Six roots are measured on `testset-v2`: NLLB-200 distilled 600M and 1.3B, SeamlessM4T v2 large, both OPUS-MT directions, and MADLAD-400-3B.
 - Three roots are unmeasured because they do not fit the 16 GB machine: NLLB-200 3.3B, MADLAD-400 10B, and Hy-MT3-30B-A3B.
 - The current recommendation is hosted `deepseek-flash` for production, with the caveats in [`translation/docs/recommendation.json`](translation/docs/recommendation.json). The classic NMT tier does not change the ranking.
@@ -15,8 +15,8 @@ Shelved on 2026-12-29. No evaluation work is active. Resume only at the owner's 
 
 ### Speech synthesis (`speech/`)
 
-- All 28 `task:speech-synthesis` records in the catalogue are mapped in [`speech/FINDINGS.md`](speech/FINDINGS.md): 17 direct TTS candidates, 8 audio LLMs or speech-to-speech models, and 3 wrong-language or component records.
-- The 29 December catalogue sweep added six speech roots (LongCat-AudioDiT2 AR and NAR, Trelis Streaming Text-to-Speech 1, 1 EN and 2, and ZONOS3-Small); three older Ming records left the 90-day window.
+- All 38 `task:speech-synthesis` records in the catalogue are mapped in [`speech/FINDINGS.md`](speech/FINDINGS.md): 21 direct TTS candidates, 13 audio LLMs or speech-to-speech models, and 4 wrong-language or component records.
+- The 29 December catalogue sweep added six speech roots (LongCat-AudioDiT2 AR and NAR, Trelis Streaming Text-to-Speech 1, 1 EN and 2, and ZONOS3-Small); three older Ming records left the 90-day window. The bookmark catch-up added ten more speech roots: Inflect Atom, Micro and Mini v3, Reverb-TTS, AmphionLive 1.0 0.6B/1.7B/4B/9B and Talker, and open-cuddle 4B.
 - The measured winner is Higgs Audio v3 TTS 4B (`bosonai/higgs-tts-3-4b`), running through mlx-audio on Apple Silicon.
 - Drama 3 is blocked at 35.9B and is not in the audition queue.
 - The next local auditions are listed in `speech/FINDINGS.md` and `speech/README.md`.
