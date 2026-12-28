@@ -74,23 +74,6 @@ docs/
 
 .now
 
-# this project: downloaded corpus archives; rebuild with eval/deno/build_testset.ts
-data/*.zip
-
-# this project: reflow staging (bevry-vibes/reflow)
-.temp-reflow/
-
-# this project: docs/ is source content here, not generated output
-!docs/
-!docs/**
-
-# this project: generated site data (deno task data)
-site/src/data/results.json
-site/public/data/
-
-# this project: sweep progress markers
-.refresh-started-*
-
 # this project: docs are source content here, not generated output
 !docs/
 !docs/**
