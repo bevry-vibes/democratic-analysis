@@ -1,0 +1,92 @@
+# 2026 December 22
+# https://github.com/bevry/base
+
+# System Files
+**/.DS_Store
+
+# Temp Files
+**/.docpad.db
+**/*.log
+**/*.cpuprofile
+**/*.heapsnapshot
+.temp/
+
+# Editor Files
+.c9/
+.vscode/
+
+# Yarn Files
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+.pnp/
+
+# Private Files
+.env
+.dev.vars
+.idea
+.cake_task_cache
+
+# Build Caches
+build/
+dist/
+bower_components/
+node_modules/
+.next/
+.wrangler/
+target/
+.build/
+.swiftpm/
+DerivedData/
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Agent State
+.crush/
+.zcode/
+.codewhale/
+.kilo/
+
+# -------------------------------------
+# CDN Inclusions, Git Exclusions
+
+# Build Outputs
+**/out.*
+**/*.out.*
+**/out/
+**/output/
+*compiled*
+edition*/
+coffeejs/
+coffee/
+es5/
+es2015/
+esnext/
+docs/
+
+# =====================================
+# CUSTOM
+
+.now
+
+# this project: downloaded corpus archives; rebuild with eval/deno/build_testset.ts
+data/*.zip
+
+# this project: reflow staging (bevry-vibes/reflow)
+.temp-reflow/
+
+# this project: docs/ is source content here, not generated output
+!docs/
+!docs/**
+
+# this project: generated site data (deno task data)
+site/src/data/results.json
+site/public/data/
+
+# this project: sweep progress markers
+.refresh-started-*
