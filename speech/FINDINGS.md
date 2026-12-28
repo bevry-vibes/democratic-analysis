@@ -30,13 +30,15 @@ Sources: [Artificial Analysis open-weights leaderboard](https://artificialanalys
 - **VoxCPM2** — CUDA ≥ 12 + ~8 GB VRAM documented; no British voice list. Revisit with a GPU.
 - **Maya1, Zonos, OpenVoice v2, XTTS v2, StyleTTS 2, MetaVoice** — not requested; older or GPU-oriented; XTTS/Coqui is effectively abandoned.
 
-## Democratic AI catalogue coverage (2026-12-08)
+## Democratic AI catalogue coverage (2026-12-29)
 
-The [Democratic AI catalogue](https://democratic-ai.bevry.me) now records **25 models tagged `task:speech-synthesis`**. The showdown above evaluated 12 engines, but most predate the catalogue's 90-day window; only Fish Audio's S2 Pro is represented in the catalogue, as Drama 3's previous release. This section maps every current root to this project so a model cannot fall between the two records. Each model name links to its catalogue page, which carries the Hugging Face card and licence evidence.
+The [Democratic AI catalogue](https://democratic-ai.bevry.me) now records **28 models tagged `task:speech-synthesis`**. The showdown above evaluated 12 engines, but most predate the catalogue's 90-day window; only Fish Audio's S2 Pro is represented in the catalogue, as Drama 3's previous release. This section maps every current root to this project so a model cannot fall between the two records. Each model name links to its catalogue page, which carries the Hugging Face card and licence evidence.
+
+The 29 December sweep added six roots: LongCat-AudioDiT2 AR 2.5B and NAR 3.5B, Trelis Streaming Text-to-Speech 1, 1 EN, and 2, and ZONOS3-Small. Three older roots (Ming-flash-omni-2.0 and the two Ming-UniAudio records) left the 90-day window.
 
 Status meanings: **candidate** = English or multilingual TTS that could plausibly render the app's word audio on this Mac and has not been auditioned; **blocked** = direct TTS but outside the CPU/Metal constraint; **not standalone TTS** = an audio LLM, speech-to-speech model, or editor whose synthesis path is conversational rather than text-to-clip; **wrong language** = no English; **component** = not a TTS model.
 
-### Direct candidates (12)
+### Direct candidates (17)
 
 | Model | Params | Licence | Languages | Status for Sumba Bisa |
 | --- | --- | --- | --- | --- |
@@ -51,9 +53,14 @@ Status meanings: **candidate** = English or multilingual TTS that could plausibl
 | [Ming-3.0-tts-tiny](https://democratic-ai.bevry.me/models/ming-3-0-tts-tiny/) | 7.9B-A1.3B | MIT | multilingual incl. en | **candidate** — larger MoE sibling; Mac runtime unverified |
 | [Audio8-TTS-Preview 0.6B](https://democratic-ai.bevry.me/models/audio8-tts-preview-0-6b/) | 0.6B | Apache-2.0 | multilingual incl. en | **candidate** — direct TTS; Realistic Air is the newer build |
 | [Audio8-TTS-Preview 0.1B](https://democratic-ai.bevry.me/models/audio8-tts-preview-0-1b/) | 0.1B | Audio8 community licence | multilingual incl. en | **candidate** — smallest Audio8 build |
+| [LongCat-AudioDiT2 AR 2.5B](https://democratic-ai.bevry.me/models/longcat-audiodit2-ar-2-5b/) | 2.5B | MIT | en, zh | **candidate** — block-autoregressive diffusion TTS; Mac runtime unverified |
+| [LongCat-AudioDiT2 NAR 3.5B](https://democratic-ai.bevry.me/models/longcat-audiodit2-nar-3-5b/) | 3.5B | MIT | en, zh | **candidate** — non-autoregressive diffusion TTS; Mac runtime unverified |
+| [Streaming Text-to-Speech 1](https://democratic-ai.bevry.me/models/streaming-text-to-speech-1/) | ~0.6B Qwen3-TTS base | Apache-2.0 | 6 languages incl. en | **candidate** — real-time clocked streaming, zero-shot cloning; Mac runtime unverified |
+| [Streaming Text-to-Speech 1 EN](https://democratic-ai.bevry.me/models/streaming-text-to-speech-1-en/) | ~0.6B Qwen3-TTS base | Apache-2.0 | en | **candidate** — English streaming model, zero-shot cloning; Mac runtime unverified |
+| [Streaming Text-to-Speech 2](https://democratic-ai.bevry.me/models/streaming-text-to-speech-2/) | ~1.7B Qwen3-TTS base | Apache-2.0 | 6 languages incl. en | **candidate** — v2.1 streaming with 24 built-in voices and cloning; Mac runtime unverified |
 | [Drama 3](https://democratic-ai.bevry.me/models/drama-3/) | 35.9B | Fish Audio research licence | multilingual incl. en | **blocked** — 35.9B, GPU-class; its S2 Pro predecessor was eliminated here for having no usable CPU runtime |
 
-### Not standalone TTS (10)
+### Not standalone TTS (8)
 
 These are audio models in the catalogue, but their synthesis path is a conversation, an audio-language response, or an editing operation — not a text-to-clip engine that can render a word list.
 
@@ -66,9 +73,7 @@ These are audio models in the catalogue, but their synthesis path is a conversat
 | [LFM3-Audio-2B](https://democratic-ai.bevry.me/models/lfm3-audio-2b/) | 2B | LFM1.0 | multilingual incl. en | **not standalone TTS** — audio foundation model (ASR + speech-to-speech) |
 | [LFM2.5-Audio-1.5B](https://democratic-ai.bevry.me/models/lfm2-5-audio-1-5b/) | 1.5B | LFM1.0 | en | **not standalone TTS** — speech-to-speech audio model with CPU GGUFs |
 | [Ming-3.0-audio-flash](https://democratic-ai.bevry.me/models/ming-3-0-audio-flash/) | 128B | MIT | en, zh | **not standalone TTS** — audio-language model with optional synthesized replies |
-| [Ming-flash-omni-2.0](https://democratic-ai.bevry.me/models/ming-flash-omni-2-0/) | 100B total / 6B active | MIT | en | **not standalone TTS** — omni model |
-| [Ming-UniAudio-16B-A3B](https://democratic-ai.bevry.me/models/ming-uniaudio-16b-a3b/) | 18B | Apache-2.0 | not stated | **not standalone TTS** — unified speech understanding, generation, and editing |
-| [Ming-UniAudio-16B-A3B-Edit](https://democratic-ai.bevry.me/models/ming-uniaudio-16b-a3b-edit/) | 18B | Apache-2.0 | not stated | **not standalone TTS** — speech editing |
+| [ZONOS3-Small](https://democratic-ai.bevry.me/models/zonos3-small/) | 61B total / 3.9B active | Apache-2.0 | 100+ speech languages | **not standalone TTS** — unified audio-language model covering TTS, ASR, and audio understanding |
 
 ### Wrong language or component (3)
 
@@ -103,7 +108,7 @@ Cloudflare Workers AI cannot test these models. Its Text-to-Speech catalogue has
 | Ming-3.0-tts-0.5B | FlexAI dedicated endpoint | 1×H100 at $4.33 per hour; self-host with SGLang-Omni. |
 | Ming-3.0-tts-tiny | none found | Self-host with SGLang-Omni. |
 | Haru-4B and Haru-122B | none found | Self-host with the Haru server or vLLM; no hosted API found. |
-| Ming-flash-omni-2.0 and Ming-UniAudio | none found | Self-host; no hosted API found. |
+| Ming-flash-omni-2.0 and Ming-UniAudio (now outside the 90-day window) | none found | Self-host; no hosted API found. |
 
 These are measurement routes, not deployment candidates: the app's free and offline constraint still applies.
 

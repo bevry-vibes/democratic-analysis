@@ -15,7 +15,8 @@ Shelved on 2026-12-29. No evaluation work is active. Resume only at the owner's 
 
 ### Speech synthesis (`speech/`)
 
-- All 25 `task:speech-synthesis` records in the catalogue are mapped in [`speech/FINDINGS.md`](speech/FINDINGS.md): 12 direct TTS candidates, 10 audio LLMs or speech-to-speech models, and 3 wrong-language or component records.
+- All 28 `task:speech-synthesis` records in the catalogue are mapped in [`speech/FINDINGS.md`](speech/FINDINGS.md): 17 direct TTS candidates, 8 audio LLMs or speech-to-speech models, and 3 wrong-language or component records.
+- The 29 December catalogue sweep added six speech roots (LongCat-AudioDiT2 AR and NAR, Trelis Streaming Text-to-Speech 1, 1 EN and 2, and ZONOS3-Small); three older Ming records left the 90-day window.
 - The measured winner is Higgs Audio v3 TTS 4B (`bosonai/higgs-tts-3-4b`), running through mlx-audio on Apple Silicon.
 - Drama 3 is blocked at 35.9B and is not in the audition queue.
 - The next local auditions are listed in `speech/FINDINGS.md` and `speech/README.md`.
