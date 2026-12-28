@@ -18,4 +18,4 @@ The project merges two archived repositories and preserves their full Git histor
 
 ## Status
 
-Shelved on 2026-12-29. The source repositories are archived. The coverage tables remain aligned with the Democratic AI catalogue.
+Shelved on 2026-12-29. The source repositories are archived. The coverage tables remain aligned with the Democratic AI catalogue. Read [STATUS.md](STATUS.md) for the track status, hosted-evaluation findings, hardware notes, and resumption steps.

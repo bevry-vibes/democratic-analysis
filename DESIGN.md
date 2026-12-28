@@ -15,7 +15,7 @@ The tracks keep their own constraints and methods. The shared purpose is evidenc
 
 [Democratic AI DESIGN.md](https://github.com/bevry-vibes/democratic-ai/blob/main/DESIGN.md) defines evaluations as optional overlay reports. A report references model ids, records setup and measurements, and states a verdict. Reports can live downstream and link from the catalogue. The planned first report is `translation-id-en` from `translation/`; a speech report from `speech/` is planned in Phase 3 of the catalogue plan. No report implementation exists yet.
 
-This repository does not hold catalogue records, tiers, or model pages.
+This repository does not hold catalogue records, tiers, or model pages. [STATUS.md](STATUS.md) records the shelved state and the resumption notes.
 
 ## Relation to Sumba Bisa
 
