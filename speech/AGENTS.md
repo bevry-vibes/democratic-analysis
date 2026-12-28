@@ -19,5 +19,7 @@ this process is documented in the upstream repo's [local tweaks pattern](https:/
 ## Project notes for agents
 
 - Heavy toolchains (python venvs, model weights, C++ runtimes) live in `~/.cache/sumba-tts/`, never inside the repo — a build once wiped the in-repo `data/` directory.
+- Generation and player scripts from `~/.cache/sumba-tts/` are archived in `toolchain/` and keep their historical paths; see `toolchain/README.md`.
+- This track is part of `democratic-lingual/`. Sumba Bisa keeps the app-side audio scripts and assets.
 - All engines must run offline and key-less on Apple Silicon CPU; see README constraints.
 - Audition mp3s are committed evidence: regenerate with the documented commands, never hand-edit.

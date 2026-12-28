@@ -47,11 +47,12 @@ Full quirks log (Higgs single-word fix, Kokoro tail artifact, venv pitfalls, Wik
 
 ```
 auditions/        committed mp3 samples + index.html player (the evidence)
-engines/          per-engine adapters + setup notes (venv paths, model downloads)
+scripts/          breath-trimming helper
+toolchain/        archived generation and player scripts from ~/.cache/sumba-tts
 FINDINGS.md       the full evidence table with citations
 ```
 
-Engine toolchains (venvs, model weights) live outside this repo in `~/.cache/sumba-tts/` — see `engines/*/setup.md`. Nothing here phones home at runtime; every engine runs fully locally.
+Engine toolchains (venvs, model weights) live outside this repo in `~/.cache/sumba-tts/` — see `toolchain/README.md` for the archived generation and player scripts and `FINDINGS.md` for setup notes. Nothing here phones home at runtime; every engine runs fully locally.
 
 <!-- LICENSE/ -->
 
