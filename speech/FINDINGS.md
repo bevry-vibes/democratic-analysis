@@ -32,9 +32,9 @@ Sources: [Artificial Analysis open-weights leaderboard](https://artificialanalys
 
 ## Democratic AI catalogue coverage (2026-12-29)
 
-The [Democratic AI catalogue](https://democratic-ai.bevry.me) now records **38 models tagged `task:speech-synthesis`**. The showdown above evaluated 12 engines, but most predate the catalogue's 90-day window; only Fish Audio's S2 Pro is represented in the catalogue, as Drama 3's previous release. This section maps every current root to this project so a model cannot fall between the two records. Each model name links to its catalogue page, which carries the Hugging Face card and licence evidence.
+The [Democratic AI catalogue](https://democratic-ai.bevry.me) now records **49 models tagged `task:speech-synthesis`**. The showdown above evaluated 12 engines, but most predate the catalogue's 90-day window; only Fish Audio's S2 Pro is represented in the catalogue, as Drama 3's previous release. This section maps every current root to this project so a model cannot fall between the two records. Each model name links to its catalogue page, which carries the Hugging Face card and licence evidence.
 
-The 29 December sweep added six roots: LongCat-AudioDiT2 AR 2.5B and NAR 3.5B, Trelis Streaming Text-to-Speech 1, 1 EN, and 2, and ZONOS3-Small. Three older roots (Ming-flash-omni-2.0 and the two Ming-UniAudio records) left the 90-day window. The bookmark catch-up added ten more: Inflect Atom, Micro and Mini v3, Reverb-TTS, AmphionLive 1.0 0.6B/1.7B/4B/9B and Talker, and open-cuddle 4B.
+The 29 December sweep added six roots: LongCat-AudioDiT2 AR 2.5B and NAR 3.5B, Trelis Streaming Text-to-Speech 1, 1 EN, and 2, and ZONOS3-Small. Three older roots (Ming-flash-omni-2.0 and the two Ming-UniAudio records) left the 90-day window. The bookmark catch-up added ten more: Inflect Atom, Micro and Mini v3, Reverb-TTS, AmphionLive 1.0 0.6B/1.7B/4B/9B and Talker, and open-cuddle 4B. The X-gap and watched-lab follow-up added eleven more: Drama-3-Japanese-v2 and ten Ampixa Labs Nepal-language TTS roots (audio8-nepali, bantawa-tts, dhimal-tts, dua, gurung-tts, khatraTTS, limbu-tts, news-tts, tiny-swar and voxcpm2-nepali).
 
 Status meanings: **candidate** = English or multilingual TTS that could plausibly render the app's word audio on this Mac and has not been auditioned; **blocked** = direct TTS but outside the CPU/Metal constraint; **not standalone TTS** = an audio LLM, speech-to-speech model, or editor whose synthesis path is conversational rather than text-to-clip; **wrong language** = no English; **component** = not a TTS model.
 
@@ -84,7 +84,7 @@ These are audio models in the catalogue, but their synthesis path is a conversat
 | [AmphionLive-1.0 9B](https://democratic-ai.bevry.me/models/amphionlive-1-0-9b/) | 9B | Apache-2.0 | multilingual | **not standalone TTS** — full-duplex speech interaction model |
 | [open-cuddle 4B](https://democratic-ai.bevry.me/models/open-cuddle-4b/) | 4B | Apache-2.0 | en | **not standalone TTS** — full-duplex speech-to-speech research preview from Haru-4B |
 
-### Wrong language or component (4)
+### Wrong language or component (15)
 
 | Model | Params | Licence | Languages | Status for Sumba Bisa |
 | --- | --- | --- | --- | --- |
@@ -92,6 +92,17 @@ These are audio models in the catalogue, but their synthesis path is a conversat
 | [Underdog-Woof-Japanese](https://democratic-ai.bevry.me/models/underdog-woof-japanese/) | 40.5 MB | Underdog non-commercial | ja | **wrong language** — Japanese only |
 | [Higgs Audio v2 tokenizer](https://democratic-ai.bevry.me/models/higgs-audio-v2-tokenizer/) | 201M | Boson research licence | n/a | **component** — audio tokenizer, not a TTS model |
 | [AmphionLive-1.0 Talker](https://democratic-ai.bevry.me/models/amphionlive-1-0-talker/) | 2.2B | Apache-2.0 | multilingual | **component** — shared streaming speech-synthesis component for AmphionLive |
+| [audio8-nepali](https://democratic-ai.bevry.me/models/audio8-nepali/) | 170M | Audio8 community licence | ne | **wrong language** — Nepali fine-tune of Audio8-TTS-Preview 0.1B |
+| [Drama-3-Japanese-v2](https://democratic-ai.bevry.me/models/drama-3-japanese-v2/) | 35.9B | Fish Audio community licence | ja | **wrong language** — Japanese fine-tune of Drama 3; also blocked at 35.9B |
+| [bantawa-tts](https://democratic-ai.bevry.me/models/bantawa-tts/) | not stated | CC-BY-NC-ND-4.0 | bap (Bantawa) | **wrong language** — gated ONNX Piper/VITS model for Bantawa |
+| [dhimal-tts](https://democratic-ai.bevry.me/models/dhimal-tts/) | not stated | CC-BY-NC-ND-4.0 | dhi (Dhimal) | **wrong language** — gated ONNX Piper/VITS model for Dhimal |
+| [gurung-tts](https://democratic-ai.bevry.me/models/gurung-tts/) | not stated | CC-BY-NC-ND-4.0 | gvr (Gurung) | **wrong language** — gated ONNX Piper/VITS model for Gurung |
+| [limbu-tts](https://democratic-ai.bevry.me/models/limbu-tts/) | not stated | CC-BY-NC-ND-4.0 | lif (Limbu) | **wrong language** — gated ONNX Piper/VITS model for Limbu |
+| [khatraTTS](https://democratic-ai.bevry.me/models/khatratts/) | not stated | internal-research-only | not stated | **unverified** — gated internal-research-only TTS stack; no accessible card |
+| [dua](https://democratic-ai.bevry.me/models/dua/) | 0.61B | CC-BY-NC-4.0 | not stated | **unverified language** — OmniVoice zero-shot cloning fine-tune; no language stated |
+| [news-tts](https://democratic-ai.bevry.me/models/news-tts/) | not stated | Ampixa gated licence | ne | **wrong language** — gated Nepali news voices built from Kokoro and RVC ONNX models |
+| [tiny-swar](https://democratic-ai.bevry.me/models/tiny-swar/) | 249M | CC-BY-SA-4.0 | ne | **wrong language** — Nepali voice-cloning TTS built on F5-TTS |
+| [voxcpm2-nepali](https://democratic-ai.bevry.me/models/voxcpm2-nepali/) | not stated | Apache-2.0 | ne | **wrong language** — Nepali VoxCPM2 fine-tune |
 
 ### Next auditions
 

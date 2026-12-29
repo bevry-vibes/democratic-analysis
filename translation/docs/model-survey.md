@@ -109,10 +109,10 @@ None of these "chats", but they cannot follow instructions and are more literal 
 Speed is tiered, not uniform: the 74M OPUS pair ran 0.18–0.35 s/segment on this machine (12–24× faster than the 4B LLM tier), while the 2.3–3B NMT models ran 1.0–2.0 s/segment — only 2–4× faster than the 4B LLM tier and about level with Hy-MT2-1.8B.
 Use them for volume, not for polish.
 
-#### The Democratic AI translation roots (eight added 2026-11-14; Hy-MT3 added 2026-12-08; versorMT added 2026-12-29)
+#### The Democratic AI translation roots (eight added 2026-11-14; Hy-MT3 added 2026-12-08; versorMT and the Ampixa Nepali voice assistant added 2026-12-29)
 
-The catalogue records ten translation roots.
-Nine are in this survey's Indonesian id-en candidate set; six were run on the same `testset-v2` and scored with the same metrics, and the other three are blocked on model size (see the measurements section below). The tenth, [`software-mansion/versorMT-EU10`][versormt], translates among ten EU languages and has no Indonesian, so it is listed for coverage only.
+The catalogue records eleven translation roots.
+Nine are in this survey's Indonesian id-en candidate set; six were run on the same `testset-v2` and scored with the same metrics, and the other three are blocked on model size (see the measurements section below). The tenth, [`software-mansion/versorMT-EU10`][versormt], translates among ten EU languages and has no Indonesian, so it is listed for coverage only. The eleventh, [`ampixa/nepa-newa-tamang-translator`][nept], is a gated Nepali ⇄ Newari and Nepali ⇄ Tamang speech-translation stack under Gemma terms; it is also listed for coverage only.
 The table is keyed to the catalogue's `task:translation` tag: general-purpose multilingual LLMs stay in §2, and hosted gateway candidates stay in §4.
 
 | model                                                | params | licence          | weights (download)          | status here                                                                        |
@@ -127,6 +127,7 @@ The table is keyed to the catalogue's `task:translation` tag: general-purpose mu
 | [`google/madlad400-3b-mt`][madlad3]                  | 3B     | **Apache-2.0**   | 11.8 GB fp32 / 5.9 GB bf16  | **measured** — 68.69 / 66.11; the only NMT model that passed token survival both ways |
 | [`google/madlad400-10b-mt`][madlad10]                | 10B    | **Apache-2.0**   | 42.9 GB fp32 / ~21 GB bf16  | **not measured** — 42.9 GB download; ~21 GB bf16 exceeds 16 GB RAM                  |
 | [`software-mansion/versorMT-EU10`][versormt]          | 45M    | Software Mansion AI Licence | compact, phone/browser friendly | **out of id-en scope** — any-to-any among 10 EU languages (de, el, en, es, fr, it, nl, pl, pt, ro); no Indonesian |
+| [`ampixa/nepa-newa-tamang-translator`][nept]          | not stated | Gemma terms of use | ~10 GB                     | **out of id-en scope** — gated Nepali ⇄ Newari and Nepali ⇄ Tamang voice assistant with ASR, TTS, and translation |
 
 [hymt3]: https://huggingface.co/tencent/Hy-MT3-30B-A3B
 [nllb600]: https://huggingface.co/facebook/nllb-200-distilled-600M
@@ -138,6 +139,7 @@ The table is keyed to the catalogue's `task:translation` tag: general-purpose mu
 [madlad3]: https://huggingface.co/google/madlad400-3b-mt
 [madlad10]: https://huggingface.co/google/madlad400-10b-mt
 [versormt]: https://huggingface.co/software-mansion/versorMT-EU10
+[nept]: https://huggingface.co/ampixa/nepa-newa-tamang-translator
 
 #### Hosted options for the oversized roots
 
