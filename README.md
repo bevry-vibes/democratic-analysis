@@ -22,7 +22,7 @@ The tracks preserve the history of the projects merged into this repository:
 | --- | --- | --- |
 | [`translation/`](translation/) | [bevry-archive/translation-comparison-en-id](https://github.com/bevry-archive/translation-comparison-en-id) | Survey, Deno harness, results, results-site source, decision log; full Git history preserved |
 | [`speech/`](speech/) | [bevry-archive/tts-comparison](https://github.com/bevry-archive/tts-comparison) | Audition player, findings, Sumba Bisa coverage, archived toolchain scripts; full Git history preserved |
-| [`isocast/`](isocast/) | isocast-bevry trial docs and research, [bevry-vibes/isocast-bevry-samples](https://github.com/bevry-vibes/isocast-bevry-samples), and the 2026-12-30/31 trial workspace | Model trial record, research, commons-licensed audit, trial scripts, fixtures, outputs, and Isocast sample fixtures; trial-document and samples histories preserved |
+| [`isocast/`](isocast/) | isocast-bevry trial docs and research, the former `bevry-vibes/isocast-bevry-samples` repository, and the 2026-12-30/31 trial workspace | Model trial record, research, commons-licensed audit, trial scripts, fixtures, outputs, and Isocast sample fixtures; trial-document and samples histories preserved |
 
 The repository was renamed from `democratic-lingual` to `democratic-analysis` on 2026-12-31 when the isocast trials, workspace, and sample fixtures merged in. The former translation and TTS comparison and samples repositories are archived or removed. Earlier local duplicates (translation-comparison-en-id, tts-comparison, isocast-bevry-samples, isocast-trials-2026-12-30) were removed.
 

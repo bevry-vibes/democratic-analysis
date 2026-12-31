@@ -45,5 +45,5 @@ isocast-bevry and sumba-bisa hold their specific implementations, product docume
 - Preserve the translation and speech histories and merge the 18 isocast trial-document commits from isocast-bevry history; the trial workspace is imported under `isocast/trials/`.
 - Keep heavy trial caches and virtual environments outside Git at `/Volumes/Scratchpad/democratic-analysis-trials` (ignored symlinks under `isocast/trials/`); remove the old local paths.
 - Merge the former `isocast-bevry-samples` companion repository (with its full Git history) into `isocast/samples/`; nothing in the samples is private (images have metadata stripped), and size is handled by keeping every file below the GitHub 100 MB file limit with full-resolution originals external in `/Volumes/Kingstons/Cache/isocast-bevry/samples/originals` via ignored symlinks.
-- Remove local `translation-comparison-en-id`, `tts-comparison`, `isocast-bevry-samples`, and `isocast-trials-2026-12-30`; keep the archived GitHub repositories in bevry-archive.
+- Remove local `translation-comparison-en-id`, `tts-comparison`, `isocast-bevry-samples`, and `isocast-trials-2026-12-30`; keep the former GitHub repositories archived (bevry-archive for the comparison repos, archived private for isocast-bevry-samples).
 - Translation and speech remain shelved; isocast trials continue under the Democratic AI sweep brief.
