@@ -5,3 +5,4 @@ Speech-synthesis and voice-cloning trials: NeuTTS, Trelis streaming TTS 1/2, Inf
 - `scripts/` — synthesis benchmark scripts.
 - `cards/` — saved model cards.
 - `out/` — generated trial outputs.
+- `auditions-bakeoff-2026-09/` — legacy audition clips moved from sumba-bisa's September 2026 TTS bake-off workspace (40 mp3 clips; the fuller player auditions remain in [speech/auditions/](../../speech/auditions/)).

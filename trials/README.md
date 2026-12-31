@@ -24,4 +24,4 @@ The evidence includes the trials for speech recognition (Peel Listen 1, TinyASR,
 - [commons-licensing/](commons-licensing/) — commons-licensed audit (`commons-licensed-audit.json`), audit script, model licence texts, and Hugging Face metadata.
 - [research/](research/) — background research: real-time speaker-effects findings and the speaker-effects proposal.
 
-Heavy working caches are not committed: `caches/`, `hf/`, `models/`, `repos/`, `uv-cache/`, and `venv/` are ignored symlinks to `/Volumes/Scratchpad/democratic-analysis-trials`. Scripts use `/Users/balupton/Projects/vibes/democratic-analysis/trials` as their trial root.
+Heavy working caches are not committed: `caches/`, `hf/`, `models/`, `repos/`, `uv-cache/`, and `venv/` are ignored symlinks to `/Volumes/Kingstons/Cache/democratic-analysis-trials`. Scripts use `/Users/balupton/Projects/vibes/democratic-analysis/trials` as their trial root.
