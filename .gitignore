@@ -78,12 +78,18 @@ docs/
 !docs/
 !docs/**
 
-# isocast trial workspace: keep trial samples, ignore heavy working caches and symlinks
-!isocast/trials/out/
-!isocast/trials/out/**
-isocast/trials/caches
-isocast/trials/hf
-isocast/trials/models
-isocast/trials/repos
-isocast/trials/uv-cache
-isocast/trials/venv
+# Trial workspace: track subject artifacts, ignore heavy working caches and symlinks
+!trials/background-removal/out/
+!trials/background-removal/out/**
+!trials/speech-enhancement/out/
+!trials/speech-enhancement/out/**
+!trials/talking-head/out/
+!trials/talking-head/out/**
+!trials/text-to-speech/out/
+!trials/text-to-speech/out/**
+trials/caches
+trials/hf
+trials/models
+trials/repos
+trials/uv-cache
+trials/venv

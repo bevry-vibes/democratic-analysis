@@ -1,6 +1,6 @@
 # Track status and resumption notes
 
-Translation and speech were shelved on 2026-12-29. The isocast model trials moved here on 2026-12-31 and continue under the Democratic AI sweep brief; do not start other evaluation work without an owner request.
+Translation and speech were shelved on 2026-12-29. The model trials moved here on 2026-12-31, organised by what is tested, and continue under the Democratic AI sweep brief; do not start other evaluation work without an owner request.
 
 ## Where each track stands
 
@@ -23,9 +23,9 @@ Translation and speech were shelved on 2026-12-29. The isocast model trials move
 - The speech toolchain scripts from `~/.cache/sumba-tts/` are archived in [`speech/toolchain/`](speech/toolchain/). They keep historical paths and need path changes before reuse.
 - Sumba Bisa keeps the app-side scripts and assets. Its handoff record remains in `sumba-bisa/.plans/1788888327000-sumba-bisa-handoff-2026-09-08.md`.
 
-### Isocast model trials (`isocast/`)
+### Model trials (`trials/`)
 
-- The trial record is [`isocast/model-trials.md`](isocast/model-trials.md), with research in [`isocast/research/`](isocast/research/), the commons-licensed audit in [`isocast/commons-licensed-audit.json`](isocast/commons-licensed-audit.json), Isocast sample fixtures and expected outputs in [`isocast/samples/`](isocast/samples/) (merged with full history from the former isocast-bevry-samples repo), and the 2026-12-30/31 workspace in [`isocast/trials/`](isocast/trials/).
+- The trial record is [`trials/model-trials.md`](trials/model-trials.md), indexed by subject in [`trials/README.md`](trials/README.md), with per-subject directories (speech recognition, text-to-speech, speech enhancement, speech-to-speech, translation, background removal, person tracking, talking-head), shared fixtures in [`trials/fixtures/`](trials/fixtures/), research in [`trials/research/`](trials/research/), the commons-licensed audit in [`trials/commons-licensing/commons-licensed-audit.json`](trials/commons-licensing/commons-licensed-audit.json), and sample fixtures and expected outputs in [`trials/samples/`](trials/samples/) (merged with full history from the former isocast-bevry-samples repo).
 - The latest sweep trialled atlas-tts (Apache-2.0, 945,296 parameters, English-only) and integrated it as opt-in `tts_engine = "atlas"` in isocast-bevry commit `fb1dbfb`: 1.62 s of audio in 98 ms in the release CLI, and 1.26 s in about 436 ms in the debug integration test, including helper start/load. Defaults unchanged.
 - Earlier trials (2026-12-30) covered TinyASR, Peel Listen 1, Kirinki-110M, Cohere Transcribe 2.0 Nano, Parakeet Ultra/Redux, Earlybird, Rumble-2-Flash, Echo-Air, ZONOS3-Mini, Audio8-TTS, VelvetVoice, Voxtral TTS, BiRefNet, withoutBG, RMBG, RVM, PHALP++, talkinghead, and others; integration status is recorded in the trial record.
 - isocast-bevry keeps the implementations and [docs/options-and-hardware.md](https://github.com/bevry-vibes/isocast-bevry/blob/main/docs/options-and-hardware.md), and links here for trial evidence. Heavy trial caches stay outside Git at `/Volumes/Scratchpad/democratic-analysis-trials`.
