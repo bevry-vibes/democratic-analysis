@@ -188,7 +188,7 @@ Checked the 29 December 2026 democratic-ai updates (main `d4d30828`; 424 records
 
 ### Reviewed and not trialled (language, size, or task)
 
-- `software-mansion/versorMT-EU10`: 45M translation model for 10 European languages (no Indonesian), Software Mansion AI Licence classified use-restricted (a note, not a filter). Outside the Indonesian id↔en scope (already noted as out of scope in democratic-lingual).
+- `software-mansion/versorMT-EU10`: 45M translation model for 10 European languages (no Indonesian), Software Mansion AI Licence classified use-restricted (a note, not a filter). Outside the Indonesian id↔en scope (already noted as out of scope in democratic-analysis).
 - `meituan-longcat/LongCat-AudioDiT2-AR-2.5B` and `NAR-3.5B`: MIT, Chinese and English only, 23.8 GB and 30.7 GB repositories (two variants each); the examples use CUDA and the single checkpoint is far beyond comfortable 16 GB M1 headroom; no Indonesian. Not downloaded.
 - `ZONOS3-Small` (Zyphra): Apache-2.0 but the catalogue records a 500 GB weight footprint (61B parameter audio-language model); not feasible on the 16 GB M1.
 - `AmphionLive-1.0-0.6B` / `1.7B` / `4B` / `9B`, `AmphionLive-1.0-Talker`, `AmphionLive-VoiceControl-9B`: Apache-2.0 full-duplex spoken dialogue agents and harness (Qwen3 backbone, 80 ms audio frames, tool use); the 0.6B card says GPU only and larger sizes need an NVIDIA server or Mac MLX setup. They target live conversational agents, not Isocast's caption/translation/dubbing stages, and no Indonesian is stated. Not trialled.
