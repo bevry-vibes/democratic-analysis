@@ -22,9 +22,9 @@ this process is documented in the upstream repo's [local tweaks pattern](https:/
 
 ## Project notes for agents
 
-- This repository holds comparison evidence and verdicts in two separate tracks: `translation/` and `speech/`.
-- `democratic-ai` holds the catalogue records and coverage tables. Evaluations are optional overlay reports, not catalogue records. Do not add model pages here.
+- This repository holds comparison evidence, trials, research, and verdicts in three tracks: `translation/`, `speech/`, and `isocast/`.
+- `democratic-ai` holds the catalogue records and coverage tables. Evaluations are optional overlay reports, not catalogue records. Do not add model pages here. Consuming repositories (isocast-bevry, sumba-bisa) hold their specific implementations and refer here for trials.
 - The translation track keeps its free/local production constraint. The speech track keeps its free, offline, Apple Silicon constraint. Hosted routes are measurement options only.
-- Heavy toolchains stay outside the repository. The speech generation scripts are archived under `speech/toolchain/`; Python virtual environments and model weights stay in `~/.cache/sumba-tts/`.
-- The project is shelved as of 2026-12-29. Do not start evaluation work without an owner request.
-- The former repositories `translation-comparison-en-id` and `tts-comparison` are archived. Their full history is in this repository.
+- Heavy toolchains stay outside the repository. The speech generation scripts are archived under `speech/toolchain/`; Python virtual environments and model weights stay in `~/.cache/sumba-tts/`. The isocast trial workspace is under `isocast/trials/`; its heavy caches are ignored symlinks to `/Volumes/Scratchpad/democratic-analysis-trials`.
+- The translation and speech tracks are shelved as of 2026-12-29. Isocast model trials continue under the Democratic AI sweep brief. Do not start evaluation work outside those requests.
+- The former repositories `translation-comparison-en-id` and `tts-comparison` are archived. Their full history is in this repository, and `isocast` carries the filtered isocast-bevry trial-document history.
