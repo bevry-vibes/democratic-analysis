@@ -26,7 +26,7 @@ The heavy speech toolchain lived outside both repositories in `~/.cache/sumba-tt
 
 ## Relation to consuming repositories
 
-isocast-bevry and sumba-bisa hold their specific implementations, product documentation, and notices. This repository holds trial and analysis evidence they refer to. The isocast-bevry trial documents moved here on 2026-12-31 and isocast-bevry links to them here.
+isocast-bevry and sumba-bisa hold their specific implementations, product documentation, and notices. This repository holds trial and analysis evidence they refer to. The isocast-bevry trial documents and sample fixtures moved here on 2026-12-31, and isocast-bevry links to them here (its ignored local `samples` symlink points at `isocast/samples/`).
 
 ## Decisions (2026-12-29)
 
@@ -44,5 +44,6 @@ isocast-bevry and sumba-bisa hold their specific implementations, product docume
 - Keep consuming repositories to their specific implementations; they refer to democratic-analysis for trial evidence.
 - Preserve the translation and speech histories and merge the 18 isocast trial-document commits from isocast-bevry history; the trial workspace is imported under `isocast/trials/`.
 - Keep heavy trial caches and virtual environments outside Git at `/Volumes/Scratchpad/democratic-analysis-trials` (ignored symlinks under `isocast/trials/`); remove the old local paths.
-- Remove local `translation-comparison-en-id`, `tts-comparison`, and `isocast-trials-2026-12-30`; keep the archived GitHub repositories in bevry-archive.
+- Merge the former `isocast-bevry-samples` companion repository (with its full Git history) into `isocast/samples/`; nothing in the samples is private (images have metadata stripped), and size is handled by keeping every file below the GitHub 100 MB file limit with full-resolution originals external in `/Volumes/Kingstons/Cache/isocast-bevry/samples/originals` via ignored symlinks.
+- Remove local `translation-comparison-en-id`, `tts-comparison`, `isocast-bevry-samples`, and `isocast-trials-2026-12-30`; keep the archived GitHub repositories in bevry-archive.
 - Translation and speech remain shelved; isocast trials continue under the Democratic AI sweep brief.
