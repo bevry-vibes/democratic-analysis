@@ -30,15 +30,15 @@ Sources: [Artificial Analysis open-weights leaderboard](https://artificialanalys
 - **VoxCPM2** — CUDA ≥ 12 + ~8 GB VRAM documented; no British voice list. Revisit with a GPU.
 - **Maya1, Zonos, OpenVoice v2, XTTS v2, StyleTTS 2, MetaVoice** — not requested; older or GPU-oriented; XTTS/Coqui is effectively abandoned.
 
-## Democratic AI catalogue coverage (2026-12-29)
+## Democratic AI catalogue coverage (2026-12-31)
 
-The [Democratic AI catalogue](https://democratic-ai.bevry.me) now records **49 models tagged `task:speech-synthesis`**. The showdown above evaluated 12 engines, but most predate the catalogue's 90-day window; only Fish Audio's S2 Pro is represented in the catalogue, as Drama 3's previous release. This section maps every current root to this project so a model cannot fall between the two records. Each model name links to its catalogue page, which carries the Hugging Face card and licence evidence.
+The [Democratic AI catalogue](https://democratic-ai.bevry.me) now records **52 models tagged `task:speech-synthesis`**. The showdown above evaluated 12 engines, but most predate the catalogue's 90-day window; only Fish Audio's S2 Pro is represented in the catalogue, as Drama 3's previous release. This section maps every current root to this project so a model cannot fall between the two records. Each model name links to its catalogue page, which carries the Hugging Face card and licence evidence.
 
-The 29 December sweep added six roots: LongCat-AudioDiT2 AR 2.5B and NAR 3.5B, Trelis Streaming Text-to-Speech 1, 1 EN, and 2, and ZONOS3-Small. Three older roots (Ming-flash-omni-2.0 and the two Ming-UniAudio records) left the 90-day window. The bookmark catch-up added ten more: Inflect Atom, Micro and Mini v3, Reverb-TTS, AmphionLive 1.0 0.6B/1.7B/4B/9B and Talker, and open-cuddle 4B. The X-gap and watched-lab follow-up added eleven more: Drama-3-Japanese-v2 and ten Ampixa Labs Nepal-language TTS roots (audio8-nepali, bantawa-tts, dhimal-tts, dua, gurung-tts, khatraTTS, limbu-tts, news-tts, tiny-swar and voxcpm2-nepali).
+The 29 December sweep added six roots: LongCat-AudioDiT2 AR 2.5B and NAR 3.5B, Trelis Streaming Text-to-Speech 1, 1 EN, and 2, and ZONOS3-Small. Three older roots (Ming-flash-omni-2.0 and the two Ming-UniAudio records) left the 90-day window. The bookmark catch-up added ten more: Inflect Atom, Micro and Mini v3, Reverb-TTS, AmphionLive 1.0 0.6B/1.7B/4B/9B and Talker, and open-cuddle 4B. The X-gap and watched-lab follow-up added eleven more: Drama-3-Japanese-v2 and ten Ampixa Labs Nepal-language TTS roots (audio8-nepali, bantawa-tts, dhimal-tts, dua, gurung-tts, khatraTTS, limbu-tts, news-tts, tiny-swar and voxcpm2-nepali). The 31 December sweep added three: atlas-tts (English CPU TTS) and two full-duplex audio models, LLaDA3.0-Live and MiniCPM-o 5.5.
 
 Status meanings: **candidate** = English or multilingual TTS that could plausibly render the app's word audio on this Mac and has not been auditioned; **blocked** = direct TTS but outside the CPU/Metal constraint; **not standalone TTS** = an audio LLM, speech-to-speech model, or editor whose synthesis path is conversational rather than text-to-clip; **wrong language** = no English; **component** = not a TTS model.
 
-### Direct candidates (21)
+### Direct candidates (22)
 
 | Model | Params | Licence | Languages | Status for Sumba Bisa |
 | --- | --- | --- | --- | --- |
@@ -62,9 +62,10 @@ Status meanings: **candidate** = English or multilingual TTS that could plausibl
 | [Inflect Micro v3](https://democratic-ai.bevry.me/models/inflect-micro-v3/) | 11.79M | Apache-2.0 | en | **candidate** — compact English multi-speaker TTS; Mac runtime unverified |
 | [Inflect Mini v3](https://democratic-ai.bevry.me/models/inflect-mini-v3/) | 34.31M | Apache-2.0 | en | **candidate** — six voices, 24 kHz; Mac runtime unverified |
 | [Reverb-TTS](https://democratic-ai.bevry.me/models/reverb-tts/) | 297M | CC-BY-NC-4.0 | en, de, fr, es, it, pl, pt | **candidate** — zero-shot voice cloning, 21.6× realtime on an M4 Pro per card; promising local candidate |
+| [atlas-tts](https://democratic-ai.bevry.me/models/atlas-tts/) | 945K | Apache-2.0 | en | **candidate** — one-core CPU voice, 1,173× realtime on an M1 core in the 31 December trial; native macOS arm64 helper |
 | [Drama 3](https://democratic-ai.bevry.me/models/drama-3/) | 35.9B | Fish Audio research licence | multilingual incl. en | **blocked** — 35.9B, GPU-class; its S2 Pro predecessor was eliminated here for having no usable CPU runtime |
 
-### Not standalone TTS (13)
+### Not standalone TTS (15)
 
 These are audio models in the catalogue, but their synthesis path is a conversation, an audio-language response, or an editing operation — not a text-to-clip engine that can render a word list.
 
@@ -83,6 +84,8 @@ These are audio models in the catalogue, but their synthesis path is a conversat
 | [AmphionLive-1.0 4B](https://democratic-ai.bevry.me/models/amphionlive-1-0-4b/) | 4B | Apache-2.0 | multilingual | **not standalone TTS** — full-duplex speech interaction model |
 | [AmphionLive-1.0 9B](https://democratic-ai.bevry.me/models/amphionlive-1-0-9b/) | 9B | Apache-2.0 | multilingual | **not standalone TTS** — full-duplex speech interaction model |
 | [open-cuddle 4B](https://democratic-ai.bevry.me/models/open-cuddle-4b/) | 4B | Apache-2.0 | en | **not standalone TTS** — full-duplex speech-to-speech research preview from Haru-4B |
+| [LLaDA3.0-Live](https://democratic-ai.bevry.me/models/llada3-0-live/) | 7.9B MoE / 1.3B active | Apache-2.0 | zh, en | **not standalone TTS** — full-duplex speech-to-speech model |
+| [MiniCPM-o 5.5](https://democratic-ai.bevry.me/models/minicpm-o-5-5/) | 35.9B | Apache-2.0 | en, zh | **not standalone TTS** — omni full-duplex model that sees, listens, speaks, and calls tools |
 
 ### Wrong language or component (15)
 

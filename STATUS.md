@@ -15,8 +15,8 @@ Shelved on 2026-12-29. No evaluation work is active. Resume only at the owner's 
 
 ### Speech synthesis (`speech/`)
 
-- All 49 `task:speech-synthesis` records in the catalogue are mapped in [`speech/FINDINGS.md`](speech/FINDINGS.md): 21 direct TTS candidates, 13 audio LLMs or speech-to-speech models, and 15 wrong-language or component records.
-- The 29 December catalogue sweep added six speech roots (LongCat-AudioDiT2 AR and NAR, Trelis Streaming Text-to-Speech 1, 1 EN and 2, and ZONOS3-Small); three older Ming records left the 90-day window. The bookmark catch-up added ten more speech roots: Inflect Atom, Micro and Mini v3, Reverb-TTS, AmphionLive 1.0 0.6B/1.7B/4B/9B and Talker, and open-cuddle 4B. The X-gap and watched-lab follow-up added eleven more: Drama-3-Japanese-v2 and ten Ampixa Labs Nepal-language TTS roots; all eleven are outside English or unverified, and six are gated.
+- All 52 `task:speech-synthesis` records in the catalogue are mapped in [`speech/FINDINGS.md`](speech/FINDINGS.md): 22 direct TTS candidates, 15 audio LLMs or speech-to-speech models, and 15 wrong-language or component records.
+- The 29 December catalogue sweep added six speech roots (LongCat-AudioDiT2 AR and NAR, Trelis Streaming Text-to-Speech 1, 1 EN and 2, and ZONOS3-Small); three older Ming records left the 90-day window. The bookmark catch-up added ten more speech roots: Inflect Atom, Micro and Mini v3, Reverb-TTS, AmphionLive 1.0 0.6B/1.7B/4B/9B and Talker, and open-cuddle 4B. The X-gap and watched-lab follow-up added eleven more: Drama-3-Japanese-v2 and ten Ampixa Labs Nepal-language TTS roots; all eleven are outside English or unverified, and six are gated. The 31 December sweep added three: atlas-tts (English CPU TTS, trialled in isocast-bevry), plus the full-duplex LLaDA3.0-Live and MiniCPM-o 5.5.
 - The measured winner is Higgs Audio v3 TTS 4B (`bosonai/higgs-tts-3-4b`), running through mlx-audio on Apple Silicon.
 - Drama 3 is blocked at 35.9B and is not in the audition queue.
 - The next local auditions are listed in `speech/FINDINGS.md` and `speech/README.md`.
