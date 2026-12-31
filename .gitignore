@@ -77,3 +77,13 @@ docs/
 # this project: docs are source content here, not generated output
 !docs/
 !docs/**
+
+# isocast trial workspace: keep trial samples, ignore heavy working caches and symlinks
+!isocast/trials/out/
+!isocast/trials/out/**
+isocast/trials/caches
+isocast/trials/hf
+isocast/trials/models
+isocast/trials/repos
+isocast/trials/uv-cache
+isocast/trials/venv

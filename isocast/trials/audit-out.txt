@@ -1,0 +1,47 @@
+total 424 commons 364 fail 60
+by license [(('Apache-2.0', True), 154), (('MIT', True), 66), (('CC-BY-NC-4.0', True), 35), (('unknown', False), 29), (('LFM-1.0', True), 22), (('LicenseRef-DAL-Source-Available-1.3', False), 19), (('CC-BY-NC-SA-4.0', True), 16), (('MiniMax-H3-Community-License', True), 8), (('webAI-Non-Commercial-License-1.0', True), 5), (('Mistral-Modified-MIT', True), 5), (('CC-BY-NC-ND-4.0', False), 4), (('Fish-Audio-Community-License-1.1', False), 4), (('CC-BY-4.0', True), 4), (('Tencent-Hy-License', True), 4), (('NVIDIA-Open-Model-License', True), 4), (('NACE-AI-Open-RAIL-M-v1.1', True), 3), (('MiniMax-Modified-MIT', True), 3), (('Qwen-Community-1.0', True), 2), (('Audio8-Community-License-1.0', True), 2), (('Apache-2.0', False), 2)]
+unclassified examples
+FALSE non-gated:
+align | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+clear | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+clips | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+drama-3 | fishaudio | Fish-Audio-Community-License-1.1 | fish-audio-community-license | Fish Audio Community License §II–III grants a “revocable and royalty-free limited license”
+drama-3-japanese-v2 | aratako | Fish-Audio-Community-License-1.1 | fish-audio-community-license | Fish Audio Community License §II–III grants a “revocable and royalty-free limited license”
+ear | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+emo | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+eye | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+face | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+finerich-27b | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+finerich-4b | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+finerich-8b | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+flito | apple | Apple-Machine-Learning-Research-License | None | Apple Machine Learning Research License: grant is personal, non-exclusive, worldwide, non-
+gist | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+groove | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+helium-1-fasttext-combined-classifier | kyutai | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+helium-1-fasttext-edu-classifier | kyutai | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+leapbundles | liquid-ai | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+lemondecider | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+lingdt-decision-fast-1-0 | antdigital-ai | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+minimax-music3 | minimax | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+moderator | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+realtime1-mini-atd | fishaudio | Fish-Audio-Community-License-1.1 | fish-audio-community-license-v1.1 | Fish Audio Community License §II–III grants a “revocable and royalty-free limited license”
+realtime1-mini-thinker | fishaudio | Fish-Audio-Community-License-1.1 | fish-audio-community-license-1.1 | Fish Audio Community License §II–III grants a “revocable and royalty-free limited license”
+redact | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+sanoocr | ampixa-labs | internal | internal | Model card license_name: internal; no public reuse licence text or grant found; https://hu
+schemer | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+shapes | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+singvl-s1-4b | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+title | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+tongue | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+toxic | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+uhm | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+uni-merge-qwen3-5-4b-domainmix-16in1 | ant-ling | unknown | None | NO-EVIDENCE
+uni-merge-qwen3-5-4b-general-10in1 | ant-ling | unknown | None | NO-EVIDENCE
+voz | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+who | desert-ant-labs | LicenseRef-DAL-Source-Available-1.3 | desert-ant-labs-source-available | Desert Ant Labs Source-Available License v1.3: compiled kernels are object-code only and n
+zoomgain-4b | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+zoomgain-9b | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+zwz2-27b | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+zwz2-27b-qwen3-8 | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+zwz2-4b | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac
+zwz2-9b | ant-ling | unknown | None | No licence found in the model card or record; no reuse grant published; https://huggingfac

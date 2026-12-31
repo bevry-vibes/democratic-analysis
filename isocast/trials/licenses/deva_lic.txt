@@ -1,0 +1,17 @@
+Ampixa Non-Commercial Research Release Terms
+
+The Ampixa-authored portions of this research checkpoint and its accompanying
+release utilities are made available for non-commercial research and education
+only, to the extent of rights held by Ampixa. Commercial use, commercial hosting,
+and incorporation in commercial products are not licensed by this release.
+
+Retain this notice, the model card, training-data provenance and all applicable
+third-party copyright and license notices when redistributing permitted portions.
+Do not imply an unrestricted license for the checkpoint or its training data.
+This release grants no rights to redistribute the underlying training datasets.
+Third-party components remain subject to their original terms; this notice does
+not replace or broaden those rights. See THIRD_PARTY_NOTICES.md and TRAINING_DATA.md.
+
+THE RELEASE IS PROVIDED AS IS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
+The authors make no guarantee of accuracy, fitness for purpose, unseen-writer
+performance, or clearance of third-party rights for other uses.

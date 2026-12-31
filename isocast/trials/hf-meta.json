@@ -1,0 +1,2546 @@
+{
+ "amphionlive-1-0-1-7b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "underdog-bark-0-8b-1-0": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "drex-v1-5": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "nace-ai-open-rail-m"
+ },
+ "llada2-2-mini": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "underdog-saluki-27b-1-0": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "zwz2-9b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "uni-merge-qwen3-5-9b-domainmix-16in1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mirage-qwen3-5-4b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "muse-glimmer-1-5-30b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ming-image-0-2-design-layer": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "sanoocr": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "internal"
+ },
+ "rani-asr": {
+  "gated": "auto",
+  "private": false,
+  "license": "other",
+  "license_name": "rani-model-licence"
+ },
+ "qwen2-vl-2b-instruct": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "khatratts": {
+  "gated": "manual",
+  "private": false,
+  "license": "other",
+  "license_name": "internal-research-only"
+ },
+ "mirage": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "qwen-audio-3-1-jev": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "cadre-2x32x32-multires": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "skill-venus-embedding-0-6b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "madlad400-3b-mt": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "audio8-tts-preview-0-6b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "kapitsa-super": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "nvidia-open-model-license"
+ },
+ "cadre-2x16x16-multires": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "mimo-v2-flash": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "qwen3-8-flash-next": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "qwen-community-1.0"
+ },
+ "kapitsa-clover": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "zyphra-fusealign-v2": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "who": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "drex-v2-0": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "nace-ai-open-rail-m"
+ },
+ "drama-3": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "fish-audio-community-license"
+ },
+ "realtime-venus": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "wemm-ecom-9b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "loyal-puli-1-5-30b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "no-anthropic-license-v1.0"
+ },
+ "lfm3-omni-2b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "kapitsa-27b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "tiny-swar": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-sa-4.0",
+  "license_name": null
+ },
+ "kapitsa-bolt": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "nvidia-open-model-license"
+ },
+ "ideogram-4-6-dev": {
+  "gated": "auto",
+  "private": false,
+  "license": "other",
+  "license_name": "ideogram-4-6-non-commercial"
+ },
+ "mimo-audio-7b-base": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "cluas": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ling-3-1-flash-base": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "glm-5-3": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "glm-5.3"
+ },
+ "kreflux-reward-9b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mimo-7b-rl": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "haru-4b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "underdog-bark-3-0-pro": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "mirage-qwen3-5-0-8b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "hy4": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "tencent-hy-license"
+ },
+ "julia-2": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mach-2-additive-medium": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "d1-omni-2b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "helium-1-fasttext-combined-classifier": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "alderson": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "kimi-k2-5": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "modified-mit"
+ },
+ "granite-docling-v2-2b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "gae-d128-1b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "liquid-codec": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "underdog-ternary-1-1": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "timestral-5m": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "longcat-next": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "granite-4-2-8b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "nemochonk-nano-95b-a7b-preview": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "mistral-5-ecosystem-open-weight-license"
+ },
+ "dots-scribe-mini": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "duplex-1-1-2b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "loyal-6gb": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "underdog-bark-3-0-clean": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "mimo-7b-rl-zero": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "mimo-v2-6-pro-mopd": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "mirage-qwen3-5-9b-demo": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "zwz2-27b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "longcat-audiodit2-ar-2-5b": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "longcat-2-5": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "toxic": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "ling-3-3-flash": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "helium-1-fasttext-edu-classifier": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "nllb-200-3-3b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "lfm2-5-350m": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "minimax-m2-7": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "other"
+ },
+ "minit2i-b-16-mf-compact": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "audio8-nepali": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "audio8-community-license-v1.0"
+ },
+ "ling-3-0-flash-sante": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "clip-vit-base-patch32": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "mimo-7b-sft": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "mimo-v2-5-base": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "qwen4-35b-a3b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "emo": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "dr-tulu2-4b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ling-3-0-tiny-ubtree": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "mimo-v2-6-distill-qwen-9b": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "velvetvoice": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-4.0",
+  "license_name": null
+ },
+ "sensenova-decision-4b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "minimax-music3": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "julia-2-nano": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "audio8-asr-infinite": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "cadre-4x16x16-multires": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "step-5-preview": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "mimo-7b-mtps": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "ling-3-2-air": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "ling-3-0-flash-ubtree": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "lfm2-24b-a2b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "fastdialoguesidon": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "qwen3-6-27b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "streaming-text-to-speech-1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "d1-omni-600m": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "mimo-v2-5": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "zoomgain-9b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "vit-gpt2-image-captioning": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "singvl-s1-27b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "dua": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "ming-3-0-asr-tiny": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "tml-d24-varloop-research": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "deva-ocr-75m-research": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "ampixa-non-commercial-research"
+ },
+ "cadre-8x16x16-multires": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "earlybird-29m": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "mimo-7b-rl-0530": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "drex-dlm": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "lingsante-3-1-air-vl": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "bantawa-tts": {
+  "gated": "manual",
+  "private": false,
+  "license": "cc-by-nc-nd-4.0",
+  "license_name": null
+ },
+ "julia-1-5": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "lidstral-arabic": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ishiki-deepfake-0-5": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "groovascore": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "groovascore-academic-research-license"
+ },
+ "duo-1-0-causal-base": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "minimax-h3-community-license"
+ },
+ "barge-in-detector": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "reki-2b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "mimo-v2-5-asr": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "finerich-8b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "ear": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "medgemma-2-e4b-it": {
+  "gated": "auto",
+  "private": false,
+  "license": "other",
+  "license_name": "health-ai-developer-foundations"
+ },
+ "clear": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "qwen-image-2-1-turbo": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "qwen-research"
+ },
+ "daisyrose-27b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "timestral-209m": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "odesa-1-mini": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "barga": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "opus-mt-en-id": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "minimax-h3-singularity-v3": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "motif-3": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "ernie-5-5-flash-base": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "ernie-5.5-flash-base-model-license-v1.0"
+ },
+ "qwen3-6-35b-a3b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "clef-2": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mach-boom": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "husky-flash": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "ideogram-4-6-dev-prompt-enhancer": {
+  "gated": "auto",
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "edge0-8b-a1b-preview": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mirage-qwen2-5-vl-7b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "groove": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "search-asr": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "sage-a1-5-27b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "vgr-searcher-9b-sft": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "longcat-audiodit2-nar-3-5b": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "seamless-m4t-v2-large": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "dust-research-v1-9b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "underdog-bark-3-0-plus": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "hy4-flash-base": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "tencent-hy-license"
+ },
+ "kapitsa-lightning": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "nvidia-open-model-license"
+ },
+ "underdog-woof-japanese": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "lfm2-8b-a1b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "minimax-h3-image-pe": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "minimax-h3-image-community-license-agreement"
+ },
+ "versormt-eu10": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "software-mansion-ai-license"
+ },
+ "zonos3-mini": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "amphionlive-voicecontrol-9b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "tinyasr": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "lemondecider": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "align": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "lingdt-decision-fast-1-0": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "duo-1-2-distill": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "minimax-h3-community-license"
+ },
+ "ergo": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "amazon-ergo-open-weight-license"
+ },
+ "ming-3-0-tts-tiny": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "lingsante-pulse-1-0": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "mimo-v2-5-pro": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "kapitsa-9b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "iris-content-guard": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "vwm": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "woof-1-0-4b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "fluid-speech-pro": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-4.0",
+  "license_name": null
+ },
+ "odesa-1-pro": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "amphionlive-1-0-0-6b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "twil-8b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "webai-non-commercial-license-ver.-1.0"
+ },
+ "mistral-large-4-1t-a52b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "mimo-v2-6-pro-rl": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "haru-122b-a10b-preview": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "clef-text-0-6b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "nepa-newa-tamang-translator": {
+  "gated": "manual",
+  "private": false,
+  "license": "other",
+  "license_name": "gemma-terms-of-use"
+ },
+ "timestral-28m": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "underdog-bark-3-0": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "cohere-transcribe-2-0-nano": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "minicpm5-15b-a2-5b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "streaming-text-to-speech-1-en": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "deepseek-v4-1-flash-1214": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "reki-2b-libero": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "speaker-separation-1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "pack-of-pups": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "wepocketmodel1-0-4b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "zwz-2b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "lfm3-vl-2b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "medgemma-2-26b-a4b-it": {
+  "gated": "auto",
+  "private": false,
+  "license": "other",
+  "license_name": "health-ai-developer-foundations"
+ },
+ "mirage-qwen2-5-vl-3b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "kimi-k3": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "kimi-k3"
+ },
+ "llada2-2-flash": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "twil-lm3-pro": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "webai-non-commercial-license-ver.-1.0"
+ },
+ "ming-3-0-audio-tiny": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "unlimited-ocr": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "thinkcat": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "thinkcat-nc-1.0"
+ },
+ "lfm3-audio-2b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "dhimal-tts": {
+  "gated": "manual",
+  "private": false,
+  "license": "cc-by-nc-nd-4.0",
+  "license_name": null
+ },
+ "nemotron-labs-cascade-3-30b-a3b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "openmdw-1.1"
+ },
+ "inflect-mini-v3": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mimo-vl-7b-sft": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "gurung-tts": {
+  "gated": "manual",
+  "private": false,
+  "license": "cc-by-nc-nd-4.0",
+  "license_name": null
+ },
+ "zac-1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "prelude-base": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "rumble-2-flash": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "duplex-1-200m": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "voxtral-mini-4b-realtime-arabic": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "lemondecider-4b-preview": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "wemm-video-35ba3b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "hy4-preview": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "aion-1-0-instruct-2-3b": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "duplex-text-1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "duplex-text-nano-en": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "amphionlive-1-0-9b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mimo-vl-7b-rl-2508": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "zwz2-27b-qwen3-8": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "glm-5-4": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "agent-venus-35ba3b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "audio8-tts-preview-0-1b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "audio8-community-license-v1.0"
+ },
+ "longcat-video-avatar-1-6": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "ling-3-0-flash-vl": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "flint": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "minimax-m2-1": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "modified-mit"
+ },
+ "nllb-200-distilled-600m": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "moderator": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "drama-3-japanese-v2": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "fish-audio-community-license"
+ },
+ "mimo-audio-tokenizer": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "minimax-h3-image": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "minimax-h3-image-community-license-agreement"
+ },
+ "mimo-audio-7b-instruct": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "invoker-render-1-0": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "apache-2.0-and-cc-by-nc-4.0"
+ },
+ "whistle": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "underdog-woof-4b-1-1": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "jyoti": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-sa-4.0",
+  "license_name": null
+ },
+ "voice-isolator": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "lfm2-5-audio-1-5b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "realtime1-mini-thinker": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "fish-audio-community-license-1.1"
+ },
+ "finerich-27b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "face": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "lfm2-5-24b-a2b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "idol": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "realtime1-mini-atd": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "fish-audio-community-license-v1.1"
+ },
+ "duo-1-0-distill": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "minimax-h3-community-license"
+ },
+ "kapitsa-flint": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "duplex-text-2": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "qwen3-5-27b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ling-3-2-flash": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "dswm": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "news-tts": {
+  "gated": "manual",
+  "private": false,
+  "license": "other",
+  "license_name": "ampixa-news-tts-gated"
+ },
+ "d1-2b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "sage-ncp-preview-9b-agent": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "shapes": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "scwm": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "dt-ocr-1-0": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ming-3-0-tts-0-5b": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "nvidia-nemotron-3-5-decision-8b-bf16": {
+  "gated": false,
+  "private": false,
+  "license": "openmdw-1.1",
+  "license_name": null
+ },
+ "inflect-micro-v3": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ernie-5-5-flash-preview": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mimo-v2-flash-base": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "julia-2-flash": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "xiaomi-lens-0": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ming-3-0-audio-flash": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "minimax-m2": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "modified-mit"
+ },
+ "uni-merge-qwen3-5-4b-general-10in1": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "yak-tokenizer": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "kapitsa-35b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "voice-isolator-v1-5": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "lingsante-pulse-refineicl-2": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "mitnc-1.0"
+ },
+ "mirage-lfm2-5-vl-1-6b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "zoomgain-4b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "inkling-2-mini-base": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "hy4-1-flash": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "tencent-hy-license"
+ },
+ "parakeet-air": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "webai-non-commercial-license-ver.-1.0"
+ },
+ "mistral-multimodal-embed-1b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "lfm3-1-7b-base": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "madlad400-10b-mt": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "omnievie-4b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "zaya1-5-8b-diffusion": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "wemm-ecom-2b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "qwen3-5-35b-a3b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mirage-lfm3-vl-2b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "voxcpm2-nepali": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "hy-mt3-30b-a3b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "sage-ncp-preview-9b-instruct": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "theta-1b": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "reki-2b-robotwin-clean": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "lfm3-1-7b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "zonos3-small": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "underdog-woof-2b-1-1": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "amphionlive-1-0-talker": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "muse-spark-open-816b-a42b": {
+  "gated": "manual",
+  "private": false,
+  "license": "other",
+  "license_name": "muse-model-license"
+ },
+ "mirage-qwen3-5-9b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "wall-brain-9b-0930": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "zwz2-4b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "uni-merge-qwen3-5-2b-domainmix-16in1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "kimi-k3-1-pro": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "kimi-k3.1-pro"
+ },
+ "mimo-7b-base": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "minimax-m3": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "minimax-community"
+ },
+ "edge0-35b-a3b-preview": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "dots-scribe": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "nemochonk-flash-422b-a24b-preview": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "mistral-5-ecosystem-open-weight-license"
+ },
+ "clips": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "tml-d24-reward-seeker-research": {
+  "gated": "auto",
+  "private": false,
+  "license": "other",
+  "license_name": "tml-non-commercial-research-license"
+ },
+ "lfm2-5-1-2b-thinking": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "minimax-m3-1-flash": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "minimax-community"
+ },
+ "uni-merge-qwen3-5-2b-general-10in1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "uni-merge-qwen3-5-0-8b-general-10in1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "aura-5b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "snap-inc-non-commercial-license"
+ },
+ "reki-2b-robotwin-cleanrand": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "finerich-4b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "nllb-200-distilled-1-3b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "streaming-multispeaker-transcription-1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "aura-1-3b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "wemm-ecom-35b-a3b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ming-image-0-2-design": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "paradee-8m-v1-3": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "vgr-searcher-9b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "limbu-tts": {
+  "gated": "manual",
+  "private": false,
+  "license": "cc-by-nc-nd-4.0",
+  "license_name": null
+ },
+ "ling-3-1-flash-1019": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "theta-3b": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "sanoasr": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "wemm-ecom-4b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "qwen3-8-2-4t-a95b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "qwen3.8-max"
+ },
+ "lfm2-5-1-2b-instruct": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "mimo-vl-7b-sft-2508": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "title": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "inkling-2-mini": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "schemer": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "lfm2-5-24b-a2b-base": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "hy4-flash": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "tencent-hy-license"
+ },
+ "ling-3-0-flash": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "iris-cyber-probe": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "twil-lm3": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "webai-non-commercial-license-ver.-1.0"
+ },
+ "underdog-poodle-4b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "singvl-s1-4b": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "gist": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "reki-2b-robocasa365": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "cohere-transcribe-2-0": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "lingsante-3-1-flash": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "minimax-h3": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "minimax-h3-community-license-agreement"
+ },
+ "beam-1-0-501b-a23b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "eye": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "kapitsa-4b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "qwen2-1-5b-instruct": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "streaming-text-to-speech-2": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "audio8-tts-realistic-air": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "sage-ncp-preview-9b-blender": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "wemm-ecom-0-8b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mitra-detector-d3": {
+  "gated": "manual",
+  "private": false,
+  "license": "other",
+  "license_name": "mitra-research-use"
+ },
+ "streaming-transcription-1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "uni-merge-qwen4-35b-a3b-general-10in1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "swin2sr-classical-sr-x2-64": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "kirinki-110m": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-4.0",
+  "license_name": "cc-by-4.0-and-apache-2.0"
+ },
+ "dust-research-v1-2b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "uni-merge-qwen3-5-4b-domainmix-16in1": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "amphionlive-1-0-4b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "drex-max-v1": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "nace-ai-open-rail-m"
+ },
+ "matilda-quokka-1-40b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "unlimited-ocr-2": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "duo-1-2-causal-base": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "minimax-h3-community-license"
+ },
+ "lfm2-5-2-6b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "limbu-ocr": {
+  "gated": "manual",
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "khatraasr": {
+  "gated": "manual",
+  "private": false,
+  "license": "other",
+  "license_name": "internal-research-only"
+ },
+ "trocr-small-handwritten": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "opus-mt-id-en": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "kirinki-global": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ocr-decision-0-8b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mimo-v2-6-flash-mopd": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "underdog-27b-1-1": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "mimo-vl-7b-rl": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "trelis-voice-isolator": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "d1-3b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "unlimited-svg": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "egyptian-arabic-tts-research": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "minimax-m2-5": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "modified-mit"
+ },
+ "ant-scout": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "underdog-27b-1-0": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "agent-venus-125ba6b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "qwen-community-1.0"
+ },
+ "talkinghead": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ishiki-asr-1-0": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-4.0",
+  "license_name": null
+ },
+ "mimo-v2-5-pro-base": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "inkling-2-small": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "cohere-nano-redux-1-58bit": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "voz": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "nex-n2-6": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "clef-vision-0-8b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "uni-merge-qwen3-5-9b-general-10in1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "julia-1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "lbs-27b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "mimo-v2-6-flash-rl": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "uni-merge-qwen3-5-0-8b-domainmix-16in1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "tongue": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "leapbundles": {
+  "gated": false,
+  "private": false,
+  "license": null,
+  "license_name": null
+ },
+ "peel-listen-1": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ornith-1-5-122b": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "aura-1-3b-teacher-talkverse": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "odesa-1-fast": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "echo-air": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "webai-non-commercial-license-ver.-1.0"
+ },
+ "reverb-tts": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "redact": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "open-cuddle-4b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "inflect-atom-v3": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "qwen-audio-3-1-jev-tiny": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-sa-4.0",
+  "license_name": null
+ },
+ "dark-arbor-tool-guard-0-8b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "timestral-123m": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "uhm": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "desert-ant-labs-source-available"
+ },
+ "dust-research-v1-4b": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "ratna-asr": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "ratna-model-terms"
+ },
+ "underdog-woof": {
+  "gated": false,
+  "private": false,
+  "license": "cc-by-nc-4.0",
+  "license_name": null
+ },
+ "theta-200m": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "lfm2-5-8b-a1b": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "lfm1.0"
+ },
+ "flito": {
+  "gated": false,
+  "private": false,
+  "license": "apple-amlr",
+  "license_name": null
+ },
+ "glm-5-3-flash": {
+  "gated": false,
+  "private": false,
+  "license": "mit",
+  "license_name": null
+ },
+ "kapitsa-dory": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": "nvidia-open-model-license"
+ },
+ "higgs-audio-v2-tokenizer": {
+  "gated": false,
+  "private": false,
+  "license": "other",
+  "license_name": null
+ },
+ "qwen3-8-27b": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "ripple-65b-preview": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ },
+ "sava": {
+  "gated": false,
+  "private": false,
+  "license": "apache-2.0",
+  "license_name": null
+ }
+}

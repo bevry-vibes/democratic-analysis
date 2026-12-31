@@ -1,0 +1,1 @@
+If you use Ratna, or build on it, name it properly: Ratna (Ampixa Labs), in your model card or documentation. This covers distilling it, training or evaluating on its outputs, and derivatives. Anyone you pass it to keeps that credit.
