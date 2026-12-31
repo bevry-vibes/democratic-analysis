@@ -33,7 +33,7 @@ The caption sidecar's full Whisper + OPUS-MT run took 28.16 s for 73.5 s of sour
 
 Default full-scene MODNet release run on 2026-12-23 (final fork build, 320×192 capture, threshold 0.60, frame-aligned matte): 9.0 s, 270 frames per file, 0 dropped frames, 0 audio dropouts; daemon ~26% CPU / 203 MB RSS, ONNX Runtime helper ~366% CPU / 142 MB RSS. Multi-full 9 s run: 270 frames/file, 0 drops, 0 audio dropouts, daemon ~63% CPU / 258 MB RSS, each helper ~210–228% CPU / 139–142 MB RSS. The rejected Apple Vision matte backend, helper, benchmark, and comparison frames were removed; only open-weight MODNet (default) and legacy PP-HumanSeg remain.
 
-`expected/trelis-tts-sample.wav` is the 2.40 s 48 kHz Trelis streaming-text-to-speech-1 English sample (`Hello everyone, welcome to the show.`, voice `en-us-female`). `expected/dodo-matte-comparison.jpg` shows dodo MicroMatte-v3 raw alpha plus RGB Fast Guided Filter on the three Genesis frames; soft wall/hair halo remained (see `docs/model-trials.md`).
+The trial samples `trelis-tts-sample.wav`, `trelis-tts2-sample.wav`, and `dodo-matte-comparison.jpg` moved to [democratic-analysis](https://github.com/bevry-vibes/democratic-analysis/tree/main/isocast/samples) on 2026-12-31, along with the model trial record ([isocast/model-trials.md](https://github.com/bevry-vibes/democratic-analysis/blob/main/isocast/model-trials.md)). The remaining files here are Isocast fixture and expected-output samples.
 
 `shared-mic-conversation.wav` is the 48 kHz mono synthetic two-speaker fixture (ArboTTS Nina/Omar voices, ~14.5 s) used by `examples/speaker-stage/shared-mic.toml` and the Trelis Tiron diarization check.
 
