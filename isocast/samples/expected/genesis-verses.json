@@ -1,0 +1,12 @@
+{
+  "language": "id",
+  "source": "samples/genesis-reading-720p.m4v",
+  "model": "grandhigh/Chatterbox-TTS-Indonesian (Apache-2.0)",
+  "lines": [
+    {"start": 27.16, "text": "In the beginning when God created the heavens and the earth,", "translation": "Pada mulanya, ketika Allah menciptakan langit dan bumi,"},
+    {"start": 33.84, "text": "the earth was a formless void and darkness covered the face of the deep, while a wind from God swept over the face of the waters.", "translation": "bumi itu tidak berbentuk dan kegelapan menutupi permukaan laut, sementara angin dari Allah menyapu permukaan air."},
+    {"start": 42.16, "text": "Then God said, Let there be light; and there was light.", "translation": "Lalu Allah berkata, Jadilah terang, dan terang pun ada."},
+    {"start": 49.40, "text": "And God saw that the light was good; and God separated the light from the darkness.", "translation": "Dan Allah melihat bahwa terang itu baik, dan Allah memisahkan terang dari kegelapan."},
+    {"start": 55.86, "text": "God called the light Day, and the darkness he called Night. And there was evening and there was morning, the first day.", "translation": "Allah memanggil hari terang, dan kegelapan yang Ia sebut Malam, dan ada malam dan ada pagi, hari pertama."}
+  ]
+}
